@@ -49,7 +49,7 @@ GPS data is recorded as raw latitude/longitude coordinates. Coordinates are not 
 | `latitude` | float | Latitude in degrees |
 | `longitude` | float | Longitude in degrees |
 | `altitude` | float | Altitude in meters above sea level |
-| `accuracy` | float | Accuracy radius in meters (68% confidence). `0.0` means no accuracy could be determined. |
+| `accuracy` | float | The radius, in meters, of the circle around the reported point that the phone estimates it is in. Lower values are more accurate. On Android, the radius has 68% confidence, and a value of `0.0` should be treated as missing. On iOS, Apple does not state a confidence level. iOS marks an invalid reading with a negative accuracy value, and mindLAMP does not record those readings. |
 
 ### Example
 
