@@ -5,31 +5,28 @@ title: "Scheduling Activities"
 description: "Configure when activities appear in participants' feeds and set up push notifications."
 ---
 
+import { Tour, TourTranscript } from '@site/src/components/Tour';
+import { scheduleSteps } from './_scheduling-tour';
+
 # Scheduling Activities
 
 Activity schedules determine when participants receive activities and notifications.
 
-## Creating a Schedule
+## Walkthrough
 
-1. Navigate to the [Activities tab](/dashboard/activities-tab).
-2. Click the **calendar icon** on the activity you want to schedule.
+<Tour name="Scheduling an activity" steps={scheduleSteps} phone={false} />
 
-![Schedule activity tooltip on calendar icon](./assets/activities_schedule_tooltip.png)
+## Schedule fields
 
-3. Click **+ Add** to add a new schedule entry.
+Each entry has these fields:
 
-![New schedule entry with Start date, Time, Repeat Interval, and Custom Times fields](./assets/scheduling_new.png)
+- **Start Date** — When the schedule begins.
+- **Time** — What time of day the activity is delivered.
+- **Repeat Interval** — How often the activity repeats: Every hour; Every 3, 6, or 12 hours; Every day; Two times every week (Tue, Thurs); Three times every week (Mon, Wed, Fri); Every week; Every 2 weeks; Two times every month; Every month; Use custom times instead; or Do not repeat (a one-time delivery).
+- **Custom Times** — When using `custom` repeat interval, specify additional delivery times.
+- **Notification Text** — The message sent with the notification, up to 250 characters.
 
-4. Configure the schedule:
-   - **Start Date** — When the schedule begins.
-   - **Time** — What time of day the activity is delivered.
-   - **Repeat Interval** — How often the activity repeats (`daily`, `weekly`, `biweekly`, `triweekly`, `monthly`, `custom`, or `none` for a one-time delivery).
-   - **Custom Times** — When using `custom` repeat interval, specify additional delivery times.
-5. Click the check mark to save.
-
-An activity can have multiple schedule entries. Each entry appears as a row with edit and delete actions:
-
-![Schedule list showing three entries with daily, none, and custom repeat intervals](./assets/scheduling_list.png)
+An activity can have multiple schedule entries, each shown as a row with edit and delete actions. For example, a mood survey could be scheduled at 9 AM and 6 PM daily.
 
 ## How Scheduling Works
 
@@ -41,10 +38,6 @@ When an activity is scheduled:
 
 For details on how scheduled activities appear in the app and when they become clickable, see the [Feed tab documentation](/app/app-tabs/feed#activity-clickability).
 
-## Multiple Schedules
-
-A single activity can have multiple schedules. For example, a mood survey could be scheduled at 9 AM and 6 PM daily.
-
 ## Notification Delivery
 
 Push notifications are delivered by the server via APNs (iOS) and FCM (Android), so they are received regardless of whether the app is open, backgrounded, or closed.
@@ -54,3 +47,9 @@ Push notifications require:
 - The participant is logged in so the server has a valid device token.
 
 If a notification cannot be delivered (e.g., device is offline), the activity still appears in the Feed when the participant next opens the app.
+
+## Written Steps
+
+### Creating a Schedule
+
+<TourTranscript steps={scheduleSteps} phone={false} />

@@ -1,0 +1,120 @@
+---
+slug: new-sign-in
+title: "Authentication Upgrade: Final Update"
+authors: [edenrozenblit]
+tags: [authentication, announcements]
+---
+
+This is the final update on [The mindLAMP Authentication Upgrade](/blog/authentication-upgrade) we announced in July. The release adds two-step sign-in and Google sign-in for research staff, session-based sign-in for the apps, and API keys for LAMP-py and Cortex. This post covers what's new for participants, research staff, and self-hosted teams, and how to prepare.
+
+<!-- truncate -->
+
+**When:** The update is coming soon for studies on BIDMC's server. We'll email the mailing list with the date before it happens. If you run your own server, you'll update on your own schedule, with our help (see [Self-hosted teams](#self-hosted-teams)).
+
+**The update is built so that participants stay signed in and passive data collection continues.** We're testing this before the release and will let you know if anything changes. Most of the changes are for research staff. Screenshots of the new screens are included below.
+
+## What applies to you
+
+The changes arrive in three places, and which ones you see depends on where your server and dashboard are hosted.
+
+| Change | Arrives with | Who gets it |
+|---|---|---|
+| New Health data prompt on iPhone | The app update | Everyone who updates the app, on any server |
+| New look for the sign-in screen and account menu, version and server shown, demo options removed | The dashboard hosted by BIDMC | Everyone who uses that dashboard, including participants in the mindLAMP app, on any server |
+| 15-minute sign-out for staff | The dashboard hosted by BIDMC | Staff who use that dashboard, on any server |
+| Two-step and Google sign-in for staff, API keys for scripts, usernames no longer case-sensitive | The server upgrade | Teams on BIDMC's server at release. Self-hosted teams once they upgrade their server |
+
+- **Teams on BIDMC's server** get everything on the release date.
+- **Self-hosted teams** see the app and dashboard changes on the release date if they use the dashboard hosted by BIDMC. Staff sign-in, credentials, and scripts keep working as they do today until you upgrade your server.
+- **Self-hosted teams that run their own copy of the dashboard** see no dashboard changes until they update it.
+
+## Participants
+
+- Participants are expected to stay signed in. Updating the app shouldn't sign them out, and data collection continues.
+- Participants don't need to do anything on release day. The updated app arrives through the App Store or Google Play like any other update, and older versions of the app keep working for now.
+- Participants keep the same username and password, and they are not asked for a verification code.
+- The sign-in screen and account menu have a new look. The app loads these screens from the web, so participants will see them even if they haven't updated the app yet. If your training materials include screenshots, plan to retake them.
+- Usernames are no longer case-sensitive, so a participant can type their ID in lowercase or uppercase.
+- Older app versions will stay supported for now, and we'll notify all teams well before that changes.
+
+### The new sign-in screen
+
+Participants choose their organization or study on the first screen, then sign in. The sign-in screen shows the server they chose.
+
+<img src={require('./assets/2026-12-sign-in/phone-organization-picker.png').default} alt="First screen: select your organization or study" width="250" /> <img src={require('./assets/2026-12-sign-in/phone-sign-in.png').default} alt="Sign-in form showing the server, language, username, and password" width="250" />
+
+Updated instructions are in [Signing In](/app/getting-started/sign-in).
+
+## For everyone
+
+- The sign-in screens and the account menu now show the version and the server you're connected to. Please include these in a screenshot when you report a problem.
+- The "Try it" and "Self Help" demo options have been removed from the login screen.
+
+<img src={require('./assets/2026-12-sign-in/phone-account-menu.png').default} alt="Account menu with the app version and server at the bottom" width="250" />
+
+## New Health data prompt on iPhone
+
+After the update, iPhone users will see a new Apple Health prompt asking whether to share past Health data with mindLAMP. Please add this to your iPhone setup instructions:
+
+- Participants should choose either of the two "share" options. mindLAMP doesn't collect Health data from before the app was installed, whichever one they pick.
+- **Participants should not choose "Don't Allow."** That turns off Health data collection going forward, so a study collecting steps, sleep, or other Health data would receive none from that participant.
+
+<img src={require('./assets/2026-12-sign-in/phone-health-prompt-1.png').default} alt="Health Access screen with the study explanation" width="250" /> <img src={require('./assets/2026-12-sign-in/phone-health-prompt-2.png').default} alt="How much data would you like to share: Past 30 Days and Future Data, or All Recorded Data and Future Data" width="250" />
+
+The full setup steps are in [Download & Set Up mindLAMP](/app/getting-started/download).
+
+## Research staff
+
+Two-step sign-in protects staff accounts even if a password is compromised.
+
+- Research staff have a separate sign-in. On the dashboard's login screen, choose **Research staff sign-in**.
+- The first time staff sign in after the update, they'll see a "Secure your account" screen and choose how they'll sign in from then on:
+  - **Continue with Google.** They'll sign in with their Google account, and their mindLAMP password stops working. The Google account's email address must be the same as their mindLAMP username.
+  - **Keep my password, add an email code.** They enter the email address their codes should go to. At each sign-in they'll type their password, then a 6-digit code sent to that address.
+- The dashboard will sign staff out after 15 minutes without activity, after a 60-second warning. Participants are not affected.
+- Staff will use the dashboard in a web browser. Signing in as staff inside the phone app sends you to the web dashboard.
+
+<img src={require('./assets/2026-12-sign-in/staff-sign-in-link.png').default} alt="Dashboard login screen with the Research staff sign-in link below the Login button" width="320" /> <img src={require('./assets/2026-12-sign-in/staff-verification-code.png').default} alt="Enter your verification code: a 6-digit code sent by email" width="320" />
+
+### Resetting a staff member's sign-in
+
+A server administrator can reset a staff member's sign-in. In the staff member's credentials, the menu now includes **Reset OAuth / Two Factor**. It generates a new temporary password, and the staff member sets up their second step again on their next login. **If a staff member has a problem with their account, ask an administrator to reset it rather than deleting the credential and creating a new one.** For teams on BIDMC's server, email **mindlamp@bidmc.harvard.edu**.
+
+<img src={require('./assets/2026-12-sign-in/staff-credential-menu.png').default} alt="Credential menu: Update Photo & Role, Reset OAuth / Two Factor, Manage API Key, Delete" width="320" /> <img src={require('./assets/2026-12-sign-in/staff-reset-credential.png').default} alt="Reset credential confirmation" width="420" />
+
+## Participant usernames and logins
+
+A few rules for participant logins are new:
+
+- A username can be an email address, or a plain name of two or more letters, numbers, underscores, or hyphens, with no spaces.
+- A plain name or participant ID works on its own. "@digitalpsych.org" is added automatically, and participants don't need to type that ending.
+- New participant IDs end in "@digitalpsych.org" in the confirmation box, where older ones ended in "@lamp.com".
+- The confirmation box for a new participant shows the temporary username and password only. The one-time link and QR code are no longer shown there.
+
+The updated steps are in [Credential Management](/dashboard/credentials) and [the Users tab](/dashboard/users-tab).
+
+## LAMP-py and Cortex
+
+LAMP-py and Cortex now connect with an API key instead of a username and password. Once a server has the upgrade, older versions of LAMP-py no longer connect to it, so please update LAMP-py and Cortex before then. See [Authentication Upgrade: LAMP-py and Cortex](/blog/lamp-py-api-keys) for how to get a key and update your scripts.
+
+## Self-hosted teams
+
+- Two-step sign-in, Google sign-in, API keys, and the account migration arrive only when you upgrade your server. Until then, staff sign in with a username and password as they do today, and scripts keep using a username and password.
+- If you use the dashboard hosted by BIDMC, you'll see its new look on the release date without upgrading anything (see [What applies to you](#what-applies-to-you)).
+- The dashboard must be updated before the server. Taking the server update without the dashboard update can leave sign-in in a broken state.
+- The server upgrade includes a one-time migration of existing accounts. It can be run first as a report that lists anything needing attention, such as two usernames that differ only by capital letters, before any change is made.
+- Support for older app versions is a server setting. If you have ongoing studies collecting passive data, turn it on when you upgrade, and turn it off as soon as your participants have updated the app.
+- The new LAMP-py works with servers that have not upgraded yet, so your analysts can update it now.
+- We'll send upgrade instructions and work with your team on timing.
+
+## How to prepare
+
+1. Tell your staff about two-step sign-in and the 15-minute sign-out.
+2. Let staff know they'll choose between Google sign-in and an email code the first time they sign in. A staff member whose mindLAMP username isn't the address of a Google account should choose the email code, and can have it sent to any address they can open. If a staff member can't complete either option, an administrator can reset their sign-in (see [Resetting a staff member's sign-in](#resetting-a-staff-members-sign-in)).
+3. If you have training materials with sign-in screenshots, plan to update them.
+4. Add the Health prompt guidance to your iPhone setup steps.
+5. If anyone on your team pulls data with scripts, have them update LAMP-py and Cortex, and have your administrator create an API key for them: open the staff member's credentials in the dashboard, choose **Manage API Key**, then **Create**. For teams on BIDMC's server, email **mindlamp@bidmc.harvard.edu** and we'll create the key. The steps are in [Authentication Upgrade: LAMP-py and Cortex](/blog/lamp-py-api-keys).
+
+## Questions?
+
+If you have questions about how these changes affect your study, or you run into any issues after the update, please email **mindlamp@bidmc.harvard.edu**.

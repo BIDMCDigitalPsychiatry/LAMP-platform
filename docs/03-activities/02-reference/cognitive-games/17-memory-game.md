@@ -14,6 +14,12 @@ A visual association memory task (TicTacToe-style) measuring visual, spatial, an
 
 **Cognitive domain:** Visual, spatial, and temporal memory
 
+## Try it
+
+The task below is the same Memory Game task participants complete in the mindLAMP app, running in the browser. It is configured with 3 images, 3 learning trials, and a 1-minute delay before recall. Nothing is saved.
+
+<iframe src="/play/play?game=memory-game" title="Try Memory Game" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
+
 ## Configuration
 
 | Setting | Description |
@@ -40,23 +46,6 @@ The task with 3 learning phases can be completed in about 90 seconds (excluding 
 1. Lindeboom, J. et al. (2002) Visual association test to detect early dementia of the Alzheimer type. Journal of Neurology, Neurosurgery & Psychiatry, 73(2), 126-133.
 
 </details>
-
-### Screenshots
-
-<div style={{display: 'flex', gap: '1rem', flexWrap: 'wrap', alignItems: 'flex-start'}}>
-  <img src="/img/cognitive-games/memory-game-gameplay1.png" alt="Memory Game screen 1" width="280" />
-  <img src="/img/cognitive-games/memory-game-gameplay2.png" alt="Memory Game screen 2" width="280" />
-</div>
-
-<div style={{display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'flex-start', marginTop: '1rem'}}>
-  <img src="/img/cognitive-games/memory-game-smarta-1.png" alt="Memory Game trial start" width="280" />
-  <img src="/img/cognitive-games/memory-game-smarta-2.png" alt="Memory Game sequence shown" width="280" />
-  <img src="/img/cognitive-games/memory-game-smarta-3.png" alt="Memory Game recall phase" width="280" />
-  <img src="/img/cognitive-games/memory-game-smarta-4.png" alt="Memory Game selection" width="280" />
-  <img src="/img/cognitive-games/memory-game-smarta-5.png" alt="Memory Game delayed recall" width="280" />
-  <img src="/img/cognitive-games/memory-game-smarta-6.png" alt="Memory Game result" width="280" />
-  <img src="/img/cognitive-games/memory-game-smarta-7.png" alt="Memory Game completion" width="280" />
-</div>
 
 ## Data
 

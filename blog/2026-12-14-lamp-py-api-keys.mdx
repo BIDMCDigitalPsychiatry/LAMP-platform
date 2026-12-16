@@ -1,0 +1,84 @@
+---
+slug: lamp-py-api-keys
+title: "Authentication Upgrade: LAMP-py and Cortex"
+authors: [edenrozenblit]
+tags: [authentication, updates]
+---
+
+As part of the [mindLAMP Authentication Upgrade](/blog/new-sign-in), LAMP-py and Cortex will connect with API keys. API keys give scripts and pipelines a dedicated way to access data, so staff passwords no longer need to be stored in code. New versions of LAMP-py and Cortex are on the way to support this, and we'll email the mailing list when they're published.
+
+<!-- truncate -->
+
+## Who this affects
+
+Developers and data scientists who pull data from mindLAMP with LAMP-py, Cortex, or other scripts. Participants and staff who only use the dashboard are not affected.
+
+API keys apply once your server has the authentication upgrade. For teams on BIDMC's server, that is the release date. Self-hosted teams keep using a username and password in scripts until they upgrade their server.
+
+The new LAMP-py works with servers that have the upgrade and servers that don't. A server that has the upgrade works only with the new LAMP-py, so please update LAMP-py and Cortex as soon as you can.
+
+## What's new
+
+- Scripts will connect with an API key. Each key is tied to one staff credential and has its own name and expiration date.
+- The key replaces the username and password in scripts. After the update, scripts that use `LAMP.connect()` with a staff username and password need to be updated to use a key.
+- New versions of the Python package (LAMP-core) and Cortex are being released to support this. Some parameter names have changed, which is the one change likely to affect an existing script, so please test your scripts with the new version (see [Before the update reaches your server](#before-the-update-reaches-your-server)).
+
+## Getting an API key
+
+Your server administrator creates the key for a staff member's credential in the dashboard. For teams on BIDMC's server, email **mindlamp@bidmc.harvard.edu** and we'll create the key for you.
+
+
+1. Open the staff member's credentials in the dashboard.
+2. Choose **Manage API Key**, then **Create**.
+3. Give the key a name and an expiration date.
+4. **The key value is shown only once**: copy it immediately. If lost, you must generate a new one.
+
+To revoke a key, open **Manage API Key** and click the trash can icon next to it.
+
+<img src={require('./assets/2026-12-sign-in/api-key-revoke.png').default} alt="Manage API Key: a key with its expiration date and a trash can icon" width="420" />
+
+<img src={require('./assets/2026-12-sign-in/api-key-create.png').default} alt="Manage API Key: Create" width="300" /> <img src={require('./assets/2026-12-sign-in/api-key-name-and-expiry.png').default} alt="New key: name and expiration date" width="300" /> <img src={require('./assets/2026-12-sign-in/api-key-created.png').default} alt="Key created, shown once (blurred here)" width="300" />
+
+## Using the key
+
+In Python, pass the key when connecting.
+
+```python
+import LAMP
+LAMP.connect(api_key='your-api-key', server_address='api.lamp.digital')
+```
+
+Cortex reads the key from an environment variable. Set `LAMP_API_KEY` in place of `LAMP_ACCESS_KEY` and `LAMP_SECRET_KEY`:
+
+```bash
+export LAMP_API_KEY="your-api-key"
+export LAMP_SERVER_ADDRESS="api.lamp.digital"
+```
+
+Other tools send the key with each request in the `x-api-key` header.
+
+On a server that has not upgraded, keep connecting with a username and password as before.
+
+## What a key can do
+
+A research staff key can read data and create participants. It can't create or change activities or sensors, post activity or sensor data, set tags, or create logins; those need an administrator's key.
+
+If your scripts write to the server as well as read from it, please contact us before the update.
+
+## Before the update reaches your server
+
+The new LAMP-py works with servers that have not upgraded yet, so we recommend updating as soon as the new versions are published. We'll email the mailing list when they are. After the update reaches your server, older versions of LAMP-py will no longer connect to it.
+
+1. Install the new packages with `pip install --upgrade LAMP-core` and, if you use Cortex, `pip install --upgrade lamp-cortex`.
+2. Run your usual scripts with your current username and password, and compare the output.
+3. Once the update reaches your server, get an API key from your administrator (see above) and replace the username and password in each script with the key.
+
+If something stops working before your server is upgraded, let us know, and install the previous version of LAMP-py in the meantime with `pip install LAMP-core==2021.10.4`.
+
+## Documentation
+
+The API and Python SDK pages in the docs will be updated when the new versions are published.
+
+## Questions?
+
+Questions or problems? Email **mindlamp@bidmc.harvard.edu**.

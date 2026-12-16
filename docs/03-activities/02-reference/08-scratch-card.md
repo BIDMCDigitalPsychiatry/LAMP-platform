@@ -13,6 +13,12 @@ Scratch Card is a motor engagement and relaxation activity where the participant
 
 **Cognitive domain:** Motor engagement, fine motor control, relaxation
 
+## Try it
+
+The activity below is the same Scratch Card activity participants use in the mindLAMP app, running in the browser with default settings (three cards and an 80% threshold). Nothing is saved.
+
+<iframe src="/play/play?game=scratch-card" title="Try Scratch Card" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
+
 ## Configuration
 
 | Setting | Description |

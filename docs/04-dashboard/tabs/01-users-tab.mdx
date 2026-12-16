@@ -1,0 +1,111 @@
+---
+slug: "/dashboard/users-tab"
+sidebar_position: 1
+sidebar_label: Users Tab
+title: "Users Tab"
+description: "Create and manage participant accounts, view individual data, and monitor collection status."
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+import { Tour, TourTranscript } from '@site/src/components/Tour';
+import { cardSteps, addSteps, aliasSteps, selectSteps, filterSteps } from './_users-tour';
+
+# Users Tab
+
+The Users tab displays all participants across all groups under the logged-in researcher account. It is the primary interface for managing participants and monitoring their status.
+
+## Walkthroughs
+
+<Tabs groupId="users-tab-walkthrough">
+<TabItem value="checking-participant-status" label="Checking participant status" default>
+
+<Tour name="Checking participant status" steps={cardSteps} phone={false} />
+
+</TabItem>
+<TabItem value="adding-a-participant" label="Adding a participant">
+
+<Tour name="Adding a participant" steps={addSteps} phone={false} />
+
+</TabItem>
+<TabItem value="setting-an-alias" label="Setting an alias">
+
+<Tour name="Setting an alias" steps={aliasSteps} phone={false} />
+
+</TabItem>
+<TabItem value="selecting-participants" label="Selecting participants">
+
+<Tour name="Selecting participants" steps={selectSteps} phone={false} />
+
+</TabItem>
+<TabItem value="filtering-by-group" label="Filtering by group">
+
+<Tour name="Filtering by group" steps={filterSteps} phone={false} />
+
+</TabItem>
+</Tabs>
+
+## Data Collection Status
+
+Each card has two color-coded indicators, **Last Passive** and **Last Active**, that show how recent the participant's data is:
+
+- **Green** — Data collected within the last 2 days.
+- **Yellow** — Data collected within the last week.
+- **Red** — Data collected within the last month.
+- **Gray** — No data collected in over 30 days, or none has ever been collected.
+
+**Last Passive** is green only when both GPS and accelerometer data arrived within the last 2 days. **Last Active** is based on the participant's most recent completed activity.
+
+## Card Icons
+
+Each participant card has three icon buttons:
+
+- **Key icon** — [Manage credentials](/dashboard/credentials) (username and password).
+- **Gear icon** — Open the [participant profile](#participant-profile).
+- **Arrow icon** — Navigate to the participant's data view.
+
+## Viewing a Participant's Profile {#participant-profile}
+
+Click the gear icon on a participant card to open their profile page.
+
+![Profile header showing participant ID](../assets/users_profile_header.png)
+
+From this page you can set the participant's nickname (alias), reset their [credentials](/dashboard/credentials), and manage their group's study configuration. All changes made here apply at the [group level](/dashboard/groups-tab#group-structure).
+
+![Activities table showing Name, Type, and Schedule columns with edit and calendar icons](../assets/users_profile_activities.png)
+
+![Sensors table showing Name and Type columns with edit icons](../assets/users_profile_sensors.png)
+
+The profile provides the same activity and sensor management as the dedicated [Activities](/dashboard/activities-tab) and [Sensors](/dashboard/sensors-tab) tabs, scoped to this participant's group.
+
+## Written Steps
+
+### Checking Participant Status
+
+Each participant is displayed as a card. The card shows who the participant is, which group they are in, and how recently their data arrived.
+
+<TourTranscript steps={cardSteps} phone={false} />
+
+### Creating Participants
+
+<TourTranscript steps={addSteps} phone={false} />
+
+The system generates the temporary credentials automatically. See [Credential Management](/dashboard/credentials#auto-generated-credentials) for details on the generated credentials, QR codes, and how to set up proper login credentials.
+
+### Giving a Participant an Alias
+
+<TourTranscript steps={aliasSteps} phone={false} />
+
+Aliases are visible only to the researcher or clinician. The participant does not see them, and they are not included in exported data.
+
+### Selecting Participants
+
+Selecting a participant reveals two actions: a setting that turns the participant's Feed on or off, and **Delete**.
+
+<TourTranscript steps={selectSteps} phone={false} />
+
+### Filtering and Searching
+
+<TourTranscript steps={filterSteps} phone={false} />
+
+Use the search bar to find specific participants.

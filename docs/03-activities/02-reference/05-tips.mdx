@@ -7,24 +7,15 @@ title: "Tips"
 
 # Tips
 
-<div style={{display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '1.5rem'}}>
-  <div style={{textAlign: 'center'}}>
-    <img src="/assets/projects/digital-clinic/tip-launch-dialog.png" alt="Tip launch dialog" width="220" />
-    <div><strong>Launch</strong> — Title and Begin button</div>
-  </div>
-  <div style={{textAlign: 'center'}}>
-    <img src="/assets/projects/digital-clinic/tip-content-with-survey.png" alt="Tip content" width="220" />
-    <div><strong>Content</strong> — Scrollable rich text</div>
-  </div>
-  <div style={{textAlign: 'center'}}>
-    <img src="/assets/projects/digital-clinic/tip-completion.png" alt="Tip completion" width="220" />
-    <div><strong>Bottom</strong> — Helpfulness prompt and Mark Complete</div>
-  </div>
-</div>
-
-Tips are educational or motivational content items that appear in the Learn tab. They support rich content including text, images, videos, and interactive elements.
+Tips are educational or motivational content items that appear in the Learn tab. A tip holds one or more content items, each with formatted text, images, or video.
 
 **ActivitySpec:** `lamp.tips`
+
+## Try it
+
+The example tip below is displayed as it appears to participants in the mindLAMP app. Its four items show formatted text, inline images, an embedded video, and expandable sections. Marking an item complete submits the response, as it does in the app; use the back arrow to move between items. Responses are not saved.
+
+<iframe src="/play/play?game=tips" title="Try an example tip" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
 ## Configuration
 
@@ -36,18 +27,28 @@ Tips are educational or motivational content items that appear in the Learn tab.
 
 ### Content Formatting
 
-Tips support [Markdown-formatted text](https://www.markdownguide.org/getting-started/), including:
+Tip text is written in [Markdown](https://www.markdownguide.org/getting-started/). The following formatting is supported:
 
 - **Headings** — `#`, `##`, `###`
 - **Bold and italic** — `**bold**` and `*italic*`
 - **Lists** — Ordered and unordered
+- **Block quotes** — `> quoted text`
 - **Links** — `[link text](url)`
-- **Images** — `![alt text](url)` or inline HTML. Upload directly (up to 4 MB, PNG/SVG/JPEG) or embed as base64 data URIs.
-- **Tables** — Standard Markdown table syntax
-- **Embedded video** — YouTube via `<iframe>`
-- **Expandable sections** — `<details>` and `<summary>` tags
+- **Images** — `![alt text](url)`. Upload directly (up to 4 MB, PNG/SVG/JPEG) or embed as base64 data URIs.
+- **Embedded video** — See [Embedding Video](#embedding-video).
+- **Expandable sections** — See [Expandable Sections](#expandable-sections).
+
+Markdown tables are not displayed as tables; use a list or an image instead.
 
 ### Embedding Video
+
+A link to a YouTube or Vimeo video on its own line is displayed as a video player inside the tip:
+
+```md
+[Video title](https://www.youtube.com/watch?v=VIDEO_ID)
+```
+
+An `<iframe>` embed also works:
 
 ```html
 <iframe width="400" height="300"
@@ -55,9 +56,19 @@ Tips support [Markdown-formatted text](https://www.markdownguide.org/getting-sta
   frameborder="0" allowfullscreen></iframe>
 ```
 
+### Expandable Sections
+
+Use `<details>` and `<summary>` tags to hide text until the participant selects it. Write the whole section on a **single line**, with the hidden text in a `<p>` tag:
+
+```html
+<details><summary><strong>Jumping to conclusions</strong></summary><p>Assuming something bad will happen without checking the other possibilities.</p></details>
+```
+
+If the tags are spread over several lines, the section does not collapse and the text is always shown. Use HTML tags such as `<strong>` and `<em>` for formatting inside the section, because Markdown is not applied there. Leave a blank line between one section and the next.
+
 ### Multiple Tip Items
 
-A single tip can contain multiple content items. Press the **(+)** icon to add additional items — all items appear on a single scrollable page. To present tips in a multi-step sequence, use an [Activity Group](/activities/reference/activity-groups) to bundle multiple tips together.
+A single tip can contain multiple content items. Press the **(+)** icon to add additional items. Participants see the items as a list and open each one on its own page. To present tips in a multi-step sequence, use an [Activity Group](/activities/reference/activity-groups) to bundle multiple tips together.
 
 ### Use Cases
 
@@ -88,7 +99,11 @@ A single tip can contain multiple content items. Press the **(+)** icon to add a
 
 ## Usage
 
-After viewing a tip, participants see a **"Was this helpful today?"** prompt with thumbs up ("Yes") and thumbs down ("No") buttons, followed by a "Mark complete" button.
+In the app, a tip opens with a launch dialog showing its title and a **Begin** button.
+
+<img src="/assets/projects/digital-clinic/tip-launch-dialog.png" alt="Tip launch dialog with the tip title and a Begin button" width="220" />
+
+At the bottom of each item, participants see a **"Was this helpful today?"** prompt with thumbs up ("Yes") and thumbs down ("No") buttons, followed by a "Mark complete" button.
 
 Tapping "Mark complete" records the response. If the participant taps "Mark complete" without explicitly selecting a thumb, the response defaults to `"Yes"`.
 

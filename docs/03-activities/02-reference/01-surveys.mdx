@@ -11,6 +11,12 @@ Surveys are configurable questionnaires that collect structured responses from p
 
 **ActivitySpec:** `lamp.survey`
 
+## Try it
+
+The example survey below is the same Survey activity participants complete in the mindLAMP app, running in the browser. It contains one question of each of the ten [question types](#question-types). Responses are not saved.
+
+<iframe src="/play/play?game=survey" title="Try an example survey" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
+
 ## Configuration
 
 Surveys are created and managed through the dashboard's [Activities tab](/dashboard/activities-tab).
@@ -44,7 +50,10 @@ mindLAMP surveys support 10 question types:
 | **Likert** | Fixed 4-point scale | Numeric string (0–3) |
 | **Matrix** | Groups related items sharing the same response scale | Selected option text |
 
-#### Question Type Examples
+The example survey above includes each type. Screenshots of the types as they appear in the app:
+
+<details>
+<summary>Question type screenshots</summary>
 
 | | | |
 |---|---|---|
@@ -54,6 +63,8 @@ mindLAMP surveys support 10 question types:
 | **Multi-Select** — Checkboxes | **Slider** — Horizontal slider | **Short Answer** — Single-line input |
 | ![Rating](/img/surveys/rating-app.png) | ![Time](/img/surveys/time-app.png) | ![Likert](/img/surveys/likert-app.png) |
 | **Rating** — Numeric rating | **Time** — HH:MM picker | **Likert** — Fixed 4-point scale |
+
+</details>
 
 :::note
 The Likert type is fixed at 4 points and cannot be modified. For custom scales, use **List** or **Slider** instead.
@@ -78,18 +89,9 @@ The first item's type determines the input style for all rows — radio buttons 
 
 Questions can include embedded images using HTML or Markdown within the question text or descriptions. For portability, consider encoding images as base64 data URIs.
 
-### Importing Pre-Built Surveys
-
-Instead of building from scratch, import validated instruments:
-
-1. Click **+ Add**, then select the import icon.
-2. Select the target group.
-3. Drag or select a JSON file.
-4. Tap **Import**.
-
-See [Import & Export](/activities/configuration#import-and-export) for details.
-
 ### Validated Instruments
+
+Instead of building a survey from scratch, validated instruments can be imported as JSON files from the **+ Add** menu. See [Import & Export](/activities/configuration#import-and-export) for the steps.
 
 Pre-built clinical instruments available for import:
 
@@ -109,18 +111,9 @@ If you have a validated survey instrument to contribute, please contact the mind
 
 ## Usage
 
-<div style={{display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '1rem'}}>
-  <div style={{textAlign: 'center'}}>
-    <img src="/assets/projects/digital-clinic/survey-launch-dialog.png" alt="Survey launch dialog" width="220" />
-    <div><strong>Launch dialog</strong> — Survey name, question count, and description</div>
-  </div>
-  <div style={{textAlign: 'center'}}>
-    <img src="/assets/projects/digital-clinic/survey-likert-question.png" alt="Survey question" width="220" />
-    <div><strong>In progress</strong> — Likert-scale question (PHQ-9) with progress indicator</div>
-  </div>
-</div>
+<img src="/assets/projects/digital-clinic/survey-launch-dialog.png" alt="Survey launch dialog showing the survey name, question count, and description" width="220" />
 
-Surveys can appear on the Assess tab and in the Feed when scheduled. Participants answer each question in sequence.
+In the app, a survey opens with a launch dialog showing its name, question count, and description. Surveys can appear on the Assess tab and in the Feed when scheduled. Participants answer each question in sequence.
 
 ### Mid-Survey Behavior
 
@@ -130,7 +123,7 @@ If a participant closes the app mid-survey, progress is auto-saved locally and t
 
 The platform automatically tracks changes to survey questions and responses. When updating a survey, consider creating a new version (via [Duplicate](/activities/configuration#duplicating-activities)) instead of modifying the existing one to preserve data integrity.
 
-### Tips
+### Recommendations
 
 - Use clear, concise question text.
 - Add descriptions to options when the meaning may not be obvious.

@@ -9,12 +9,15 @@ title: "Journal"
 
 A freeform journaling activity where participants can record thoughts, write lists, and make notes. Entries are date and time stamped and appear in the Manage tab. Previous entries can be recalled and read at any time.
 
-| | |
-|---|---|
-| ![Journal on Manage tab](/img/journal/manage-tab.png) | ![New journal entry](/img/journal/new-entry.png) |
-| **Manage tab** — Journal activity card | **New entry** — Writing with mood prompt |
+<img src="/img/journal/manage-tab.png" alt="Journal activity card on the Manage tab" width="220" />
 
 **ActivitySpec:** `lamp.journal`
+
+## Try it
+
+The activity below is the same Journal activity participants use in the mindLAMP app, running in the browser. The entry is not saved.
+
+<iframe src="/play/play?game=journal" title="Try Journal" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
 ## Configuration
 

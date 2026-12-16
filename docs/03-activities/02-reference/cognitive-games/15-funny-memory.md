@@ -13,6 +13,12 @@ Also known as the Associative Memory Game, Funny Memory is derived from visual a
 
 **Cognitive domain:** Associative memory, visual memory
 
+## Try it
+
+The task below is the same Funny Memory task participants complete in the mindLAMP app, running in the browser. It is configured with 2 learning trials, 5 seconds per image, and a 1-minute delay. The task records spoken answers, so it asks for microphone access after **Start** is pressed. Nothing is saved.
+
+<iframe src="/play/play?game=funny-memory" title="Try Funny Memory" loading="lazy" allow="microphone" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
+
 ## Configuration
 
 The game uses a fixed set of image pairs. The delay period between learning and recall phases can be customized within the mindLAMP platform.
@@ -33,18 +39,6 @@ The assessment progresses through multiple phases:
 1. Lindeboom, J. et al. (2002) Visual association test to detect early dementia of the Alzheimer type. Journal of Neurology, Neurosurgery, and Psychiatry, 73(2), 126-133. DOI: [10.1136/jnnp.73.2.126](https://doi.org/10.1136/jnnp.73.2.126)
 
 </details>
-
-### Screenshots
-
-<div style={{display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'flex-start'}}>
-  <img src="/img/cognitive-games/funny-memory-1.png" alt="Funny Memory instructions" width="280" />
-  <img src="/img/cognitive-games/funny-memory-2.png" alt="Funny Memory learning phase" width="280" />
-  <img src="/img/cognitive-games/funny-memory-3.png" alt="Funny Memory delay phase" width="280" />
-  <img src="/img/cognitive-games/funny-memory-4.png" alt="Funny Memory free recall" width="280" />
-  <img src="/img/cognitive-games/funny-memory-5.png" alt="Funny Memory cued recall" width="280" />
-  <img src="/img/cognitive-games/funny-memory-6.png" alt="Funny Memory recognition" width="280" />
-  <img src="/img/cognitive-games/funny-memory-7.png" alt="Funny Memory completion" width="150" />
-</div>
 
 ## Data
 

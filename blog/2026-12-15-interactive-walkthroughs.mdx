@@ -1,0 +1,49 @@
+---
+slug: interactive-walkthroughs
+title: "New Interactive Walkthroughs in the Docs"
+authors: [edenrozenblit]
+tags: [tutorials, updates]
+---
+
+import { Tour } from '@site/src/components/Tour';
+import { iosSteps } from '@site/docs/02-app/01-getting-started/_download-tour';
+
+We've added interactive walkthroughs to the docs for the most common tasks in the dashboard and the app. If you're a coordinator or RA learning the dashboard, or you're showing a participant how to use the app, these are for you.
+
+<!-- truncate -->
+
+Each walkthrough goes through a task one screen at a time, with the button or field for that step circled. Here's the one for setting up the app on an iPhone:
+
+<Tour name="Setting up on iPhone" steps={iosSteps} />
+
+The same steps are still written out at the bottom of each page if you'd rather read them.
+
+## What's covered so far
+
+**Dashboard**
+
+- **[Users Tab](/dashboard/users-tab)**: checking participant status, adding a participant, setting an alias, selecting participants, and filtering by group
+- **[Activities Tab](/dashboard/activities-tab)**: adding, importing, editing, exporting, and deleting activities
+- **[Sensors Tab](/dashboard/sensors-tab)**: adding a sensor
+- **[Groups Tab](/dashboard/groups-tab)**: creating, renaming, and deleting a group
+- **[Scheduling Activities](/dashboard/scheduling)**: setting a schedule and its reminder
+- **[Credential Management](/dashboard/credentials)**: adding a login and resetting a password
+
+**App** (these work on a phone, so you can send a participant the link)
+
+- **[Download & Set Up mindLAMP](/app/getting-started/download)** (iPhone)
+- **[Signing In](/app/getting-started/sign-in)**
+- **[Feed Tab](/app/app-tabs/feed)**
+- **[Learn, Assess & Manage Tabs](/app/app-tabs/learn-assess-manage)**
+- **[Portal Tab](/app/app-tabs/portal)**
+
+## Activities you can try
+
+Most activity pages now have the activity itself on the page, so you can try it the way a participant would before adding it to your study. Nothing you enter is saved.
+
+- **Newly added:** [Surveys](/activities/reference/surveys), [Tips](/activities/reference/tips), [DBT Diary Card](/activities/reference/dbt-diary-card), [Breathe](/activities/reference/breathe), [Journal](/activities/reference/journal), and [Scratch Card](/activities/reference/scratch-card)
+- **Cognitive games:** nearly all of them, listed under [Cognitive Games](/activities/reference/cognitive-games)
+
+## Tell us what's missing
+
+We're still adding to these. If a step doesn't match what you see, or there's a task you'd like a walkthrough for, email mindlamp@bidmc.harvard.edu.

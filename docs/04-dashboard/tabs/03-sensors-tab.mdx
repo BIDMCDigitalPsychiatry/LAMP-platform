@@ -6,37 +6,36 @@ title: "Sensors Tab"
 description: "Enable passive data collection sensors and configure sampling parameters."
 ---
 
+import { Tour, TourTranscript } from '@site/src/components/Tour';
+import { addSensorSteps } from './_sensors-tour';
+
 # Sensors Tab
 
 The Sensors tab allows researchers and clinicians to configure which passive sensors are active for their study groups.
 
-![The Sensors tab showing sensor cards with name, type, group, and edit icons](../assets/sensors_tab_overview.png)
+![The Sensors tab showing a sensor card with name, type, group, and an edit icon](../assets/tour_sens_overview.png)
 
-## Adding a Sensor
+## Walkthrough
 
-1. Navigate to the **Sensors** tab.
-2. Click the blue **+ Add** button.
-3. Select the group you want to add the sensor to.
-4. Name your sensor (e.g., "GPS", "Accelerometer").
-5. Select the sensor spec from the dropdown (e.g., `lamp.gps`, `lamp.accelerometer`).
-6. Click **Add** to save.
-
-![Add Sensor dialog with Group, Name, and Sensor spec fields](../assets/sensors_add_dialog.png)
-
-The Sensor spec dropdown lists all available sensor types:
-
-![Sensor spec dropdown showing all available sensor types](../assets/sensors_spec_list.png)
+<Tour name="Adding a sensor" steps={addSensorSteps} phone={false} />
 
 ## Available Sensors
 
 Sensors added through this tab correspond to the device sensors and health data types available on participants' devices. See [Sensors & Passive Data](/sensors-data) for the complete list of available sensor specs and their data fields.
 
-## Sensor List
+## Viewing Sensors
 
 Each sensor entry shows:
 
 - **Name** — The display name you assigned.
+- **Type** — The sensor spec.
 - **Group** — Which group the sensor belongs to.
+
+## Editing a Sensor
+
+Click the pencil icon on a sensor card to open **Update Sensor**. Change the **Name** or the **Sensor spec**, then click **Update**.
+
+![Update Sensor dialog with Group, Name, and Sensor spec fields and an Update button](../assets/tour_sens_update.png)
 
 ## Sampling Rates
 
@@ -47,3 +46,9 @@ Sampling rates (how frequently a sensor collects data) are configurable but are 
 Select a sensor by checking its box to reveal the **Delete** action. This stops data collection for that sensor type across the group. Previously collected data is not deleted.
 
 ![Selected sensor with Delete action bar](../assets/sensors_selected_actions.png)
+
+## Written Steps
+
+### Adding a Sensor
+
+<TourTranscript steps={addSensorSteps} phone={false} />

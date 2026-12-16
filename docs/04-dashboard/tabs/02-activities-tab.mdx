@@ -1,0 +1,98 @@
+---
+slug: "/dashboard/activities-tab"
+sidebar_position: 2
+sidebar_label: Activities Tab
+title: "Activities Tab"
+description: "Create and configure surveys, cognitive games, tips, and other activities for your study."
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+import { Tour, TourTranscript } from '@site/src/components/Tour';
+import { addSteps, importSteps, selectSteps, editSteps } from './_activities-tour';
+
+# Activities Tab
+
+The Activities tab is where researchers and clinicians create, configure, and manage all activities for their study or clinical program.
+
+![The Activities tab showing activity cards with name, type, group, and edit/schedule icons](../assets/tour_act_overview.png)
+
+## Walkthroughs
+
+<Tabs groupId="activities-tab-walkthrough">
+<TabItem value="adding-activities" label="Adding activities" default>
+
+<Tour name="Adding activities" steps={addSteps} phone={false} />
+
+</TabItem>
+<TabItem value="importing-activities" label="Importing activities">
+
+<Tour name="Importing activities" steps={importSteps} phone={false} />
+
+</TabItem>
+<TabItem value="editing-an-activity" label="Editing an activity">
+
+<Tour name="Editing an activity" steps={editSteps} phone={false} />
+
+</TabItem>
+<TabItem value="exporting-or-deleting-activities" label="Exporting or deleting activities">
+
+<Tour name="Exporting or deleting activities" steps={selectSteps} phone={false} />
+
+</TabItem>
+</Tabs>
+
+## Viewing Activities
+
+The Activities tab displays all activities in the current scope with:
+
+- **Name** — The activity title.
+- **Type** — Whether the activity is a tip, survey, cognitive test, manage activity, or activity group.
+- **Group** — Which group the activity belongs to.
+
+Use the search bar and group filter to find specific activities.
+
+## Activity types in the + Add menu
+
+**Create a new...**
+- **Survey Instrument** — Configurable questionnaires (see [Surveys](/activities/reference/surveys)).
+- **Activity Group** — Bundle multiple activities together (see [Activity Groups](/activities/reference/activity-groups)).
+- **Activity Module**
+
+**Smartphone Cognitive Tests**
+- **Cognitive games** — Standardized games covering executive functioning, memory, attention, language processing, spatial reasoning, processing speed, social cognition, and decision-making (see [Cognitive Games](/activities/reference#assess)).
+- **Tips** — Educational content for the Learn tab (see [Tips](/activities/reference/tips)).
+- **Breathe** — Guided breathing exercises (see [Breathe](/activities/reference/breathe)).
+- **Journal** — Free-form journaling (see [Journal](/activities/reference/journal)).
+- **DBT Diary Card** — Dialectical Behavior Therapy diary card (see [DBT Diary Card](/activities/reference/dbt-diary-card)).
+- **Voice Recording** — Audio recording activities (see [Voice Recording](/activities/reference/voice-recording)).
+
+## Scheduling
+
+Click the calendar icon on an activity card to configure its schedule. See [Scheduling](/dashboard/scheduling) for the full workflow and options.
+
+## Written Steps
+
+### Creating Activities
+
+Click **+ Add** to add activities. There are two routes: import activities from a file, or create a new one.
+
+<TourTranscript steps={addSteps} phone={false} />
+
+### Importing Activities
+
+<TourTranscript steps={importSteps} phone={false} />
+
+Keep the exported `export.json` file as it is: the import step reads this file directly. See [Import and Export](/activities/configuration#import-and-export) for the full workflow.
+
+### Editing Activities
+
+<TourTranscript steps={editSteps} phone={false} />
+
+Common options include title, description, icon, tab placement, and activity-specific settings. See [Activity Configuration](/activities/configuration) for the full list of common settings and details on each option.
+
+### Exporting and Deleting Activities
+
+<TourTranscript steps={selectSteps} phone={false} />
+
+Activities can be exported and imported as JSON files. See [Import and Export](/activities/configuration#import-and-export) for the full workflow.

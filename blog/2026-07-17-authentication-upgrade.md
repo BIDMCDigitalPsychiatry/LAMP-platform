@@ -104,7 +104,7 @@ LAMP.connect('user@example.com', 'password', 'server.example.com')
 The updated SDK uses API keys for programmatic access:
 ```python
 import LAMP
-LAMP.connect(access_key='your-api-key', server_address='server.example.com')
+LAMP.connect(api_key='your-api-key', server_address='server.example.com')
 ```
 
 **How to get an API key:**
