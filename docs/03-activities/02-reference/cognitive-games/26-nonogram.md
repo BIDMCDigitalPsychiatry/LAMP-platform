@@ -5,17 +5,17 @@ sidebar_label: Nonogram
 title: "Nonogram"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Nonogram
 
 Nonograms are logic puzzles that require constraint satisfaction and deductive reasoning. Participants fill in a grid using number clues that indicate how many consecutive cells are filled in each row and column. The task engages logical deduction, working memory, spatial reasoning, and planning.
 
 **ActivitySpec:** `lamp.nonogram`
 
-**Cognitive domain:** Logic, deductive reasoning, working memory, spatial reasoning
+**Cognitive domain:** <GameDomains slug="nonogram" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=nonogram" title="Play Nonogram" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

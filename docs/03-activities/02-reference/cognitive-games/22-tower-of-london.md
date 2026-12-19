@@ -5,17 +5,17 @@ sidebar_label: Tower of London
 title: "Tower of London"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Tower of London
 
 The Tower of London task is a classic neuropsychological test of executive function and planning ability (Shallice, 1982). Participants must rearrange colored balls on three pegs to match a goal pattern, using the fewest moves possible. The task engages prefrontal cortical regions involved in goal-directed planning and problem-solving.
 
 **ActivitySpec:** `lamp.tower_of_london`
 
-**Cognitive domain:** Planning, problem-solving, executive function
+**Cognitive domain:** <GameDomains slug="tower-of-london" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=tower-of-london" title="Play Tower of London" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

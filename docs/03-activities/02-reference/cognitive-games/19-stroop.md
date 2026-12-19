@@ -5,17 +5,17 @@ sidebar_label: Stroop
 title: "Stroop Color-Word Test"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Stroop Color-Word Test
 
 The Stroop Color-Word Interference Test (Stroop, 1935) measures selective attention, cognitive control, and interference suppression. Color words are displayed in mismatching ink colors, and participants must name the ink color while ignoring the word itself. The Stroop effect -- slower responses on incongruent trials -- is one of the most robust findings in cognitive psychology.
 
 **ActivitySpec:** `lamp.stroop`
 
-**Cognitive domain:** Selective attention, cognitive control, interference suppression
+**Cognitive domain:** <GameDomains slug="stroop" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=stroop" title="Play Stroop Color-Word Test" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

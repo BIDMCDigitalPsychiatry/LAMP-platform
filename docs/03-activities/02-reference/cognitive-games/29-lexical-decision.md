@@ -5,17 +5,17 @@ sidebar_label: Lexical Decision
 title: "Lexical Decision Task"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Lexical Decision Task
 
 The Lexical Decision Task is one of the most widely used paradigms in psycholinguistics (Rubenstein et al., 1970). Participants see strings of letters and decide whether each is a real English word or not. The task measures lexical access speed, word frequency sensitivity, and discrimination ability (d-prime). Response times to words versus nonwords reveal the efficiency of lexical retrieval.
 
 **ActivitySpec:** `lamp.lexical_decision`
 
-**Cognitive domain:** Word recognition, lexical access, language processing
+**Cognitive domain:** <GameDomains slug="lexical-decision" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=lexical-decision" title="Play Lexical Decision Task" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

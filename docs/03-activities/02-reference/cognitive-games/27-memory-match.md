@@ -5,17 +5,17 @@ sidebar_label: Memory Match
 title: "Memory Match"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Memory Match
 
 Memory Match is a classic card-matching task that engages visual-spatial recognition memory and working memory. Participants flip pairs of cards to find matching symbols, relying on spatial recall to remember previously revealed positions. The task measures recognition accuracy, spatial recall efficiency, and working memory load management.
 
 **ActivitySpec:** `lamp.memory_match`
 
-**Cognitive domain:** Visual-spatial recognition memory, working memory
+**Cognitive domain:** <GameDomains slug="memory-match" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=memory-match" title="Play Memory Match" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

@@ -5,17 +5,17 @@ sidebar_label: Wisconsin Card Sorting Test
 title: "Wisconsin Card Sorting Test"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Wisconsin Card Sorting Test
 
 The Wisconsin Card Sorting Test (WCST) is the gold-standard measure of cognitive flexibility, set-shifting, and abstract reasoning. Participants sort cards by matching to one of four key cards, but the sorting rule (color, shape, or number) is never stated — they must infer it from correctness feedback. The rule changes without warning after 10 consecutive correct sorts, requiring flexible adaptation. Perseverative errors (continuing to sort by the old rule after a shift) are the most clinically informative metric.
 
 **ActivitySpec:** `lamp.wcst`
 
-**Cognitive domain:** Cognitive flexibility, set-shifting, abstract reasoning
+**Cognitive domain:** <GameDomains slug="wcst" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=wcst" title="Play Wisconsin Card Sorting Test" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

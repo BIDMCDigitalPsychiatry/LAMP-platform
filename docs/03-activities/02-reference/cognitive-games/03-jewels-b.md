@@ -5,6 +5,8 @@ sidebar_label: Jewels B
 title: "Jewels B"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Jewels B
 
 
@@ -12,11 +14,9 @@ Jewels B is the alternating variant of the Jewels Trail Making Test. Instead of 
 
 **ActivitySpec:** `lamp.jewels_b`
 
-**Cognitive domain:** Executive function, set-shifting, visual and motor abilities
+**Cognitive domain:** <GameDomains slug="jewels-b" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=jewels-b" title="Play Jewels B" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -73,6 +73,10 @@ Scoring is out of 100 points, with each incorrect jewel resulting in a deduction
 3. Magdalene R. Bracken et al. (2019) Trail Making Test: Comparison of paper-and-pencil and electronic versions, Applied Neuropsychology: Adult, 26:6, DOI: [10.1080/23279095.2018.1460371](https://doi.org/10.1080/23279095.2018.1460371)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="jewels-b" />
 
 ## Data
 

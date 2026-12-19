@@ -5,17 +5,17 @@ sidebar_label: Flanker
 title: "Eriksen Flanker Task"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Eriksen Flanker Task
 
 The Eriksen Flanker Task measures attentional control and conflict resolution (Eriksen & Eriksen, 1974). A central target arrow is flanked by surrounding arrows that either match or conflict with its direction. The participant must respond to the center arrow while ignoring the flankers. The Flanker effect (incongruent RT minus congruent RT) quantifies attentional interference. This task is a core component of the NIH Toolbox Cognition Battery and the Attention Network Test.
 
 **ActivitySpec:** `lamp.flanker`
 
-**Cognitive domain:** Attentional control, conflict resolution, selective attention
+**Cognitive domain:** <GameDomains slug="flanker" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=flanker" title="Play Eriksen Flanker Task" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

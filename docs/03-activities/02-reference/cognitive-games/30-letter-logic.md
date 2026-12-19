@@ -5,17 +5,17 @@ sidebar_label: Letter Logic
 title: "Letter Logic"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Letter Logic
 
 Letter Logic is a constrained word-guessing task that measures vocabulary breadth, hypothesis testing, constraint satisfaction, and working memory updating. Participants guess a secret 5-letter word, receiving color-coded feedback after each attempt: green for correct position, yellow for correct letter in wrong position, and gray for letters not in the word. The task combines linguistic knowledge with logical deduction.
 
 **ActivitySpec:** `lamp.letter_logic`
 
-**Cognitive domain:** Vocabulary, hypothesis testing, constraint satisfaction, working memory
+**Cognitive domain:** <GameDomains slug="letter-logic" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=letter-logic" title="Play Letter Logic" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

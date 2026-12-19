@@ -5,18 +5,18 @@ sidebar_label: D-Cog
 title: "D-Cog"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # D-Cog
 
 
-Similar to Cats and Dogs, D-Cog presents an array of boxes that briefly reveal their contents — the participant must select boxes with dogs behind them. If all correct, the next level adds 2 more boxes and 1 more dog; if incorrect, the next level has 2 fewer boxes and 1 less dog. The number of boxes caps at 10, and the game lasts no longer than 2 minutes. Similar to the iBOCA3 counterpart. The game uses a 2-parameter logistic IRT (Item Response Theory) model for scoring, providing an ability estimate on a 0-10 scale rather than a simple percentage.
+D-Cog is a brief cognitive test, designed as a cognitive "vital sign" that can be completed at home in under two minutes (McKenna et al., 2025). Similar to Cats and Dogs, D-Cog presents an array of boxes that briefly reveal their contents — the participant must select boxes with dogs behind them. If all correct, the next level adds 2 more boxes and 1 more dog; if incorrect, the next level has 2 fewer boxes and 1 less dog. The number of boxes caps at 10, and the game lasts no longer than 2 minutes. Similar to the iBOCA3 counterpart. The game uses a 2-parameter logistic IRT (Item Response Theory) model for scoring, providing an ability estimate on a 0-10 scale rather than a simple percentage.
 
 **ActivitySpec:** `lamp.dcog`
 
-**Cognitive domain:** Visual and working memory, attention, response control, set-shifting
+**Cognitive domain:** <GameDomains slug="d-cog" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=d-cog" title="Play D-Cog" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -39,9 +39,13 @@ Scoring is based on the number of dogs remembered correctly across trials.
 <details>
 <summary>References</summary>
 
-1. Weil, R. S. et al. (2017) The cats-and-dogs test: a tool to identify visuoperceptual deficits in Parkinson's disease. Movement Disorders, 32(12), 1789-1790. DOI: [10.1002/mds.27176](https://doi.org/10.1002/mds.27176)
+1. McKenna, M. A. M. et al. (2025) Development of an at-home cognitive "vital sign" to detect cognitive changes in Alzheimer's disease. Alzheimer's & Dementia, 21(S3), e106935. DOI: [10.1002/alz70857_106935](https://doi.org/10.1002/alz70857_106935)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="d-cog" />
 
 ## Data
 

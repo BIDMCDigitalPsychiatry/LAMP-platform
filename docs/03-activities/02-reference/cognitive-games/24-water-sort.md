@@ -5,17 +5,17 @@ sidebar_label: Water Sort
 title: "Water Sort"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Water Sort
 
 Water Sort is a planning and problem-solving task in the same family as the Tower of London and Tower of Hanoi. Participants sort colored blocks into tubes so each tube contains only one color. The task engages executive function, including planning, working memory, and inhibitory control.
 
 **ActivitySpec:** `lamp.water_sort`
 
-**Cognitive domain:** Planning, executive function, working memory, inhibitory control
+**Cognitive domain:** <GameDomains slug="water-sort" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=water-sort" title="Play Water Sort" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

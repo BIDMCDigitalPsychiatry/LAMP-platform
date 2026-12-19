@@ -5,17 +5,17 @@ sidebar_label: Mental Rotation
 title: "Mental Rotation"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Mental Rotation
 
 The Mental Rotation task measures spatial visualization ability. Participants view two shapes side by side and decide whether they are the same shape (just rotated) or different shapes (one is mirror-flipped). Response time increases linearly with angular disparity, a classic finding in cognitive psychology (Shepard & Metzler, 1971).
 
 **ActivitySpec:** `lamp.mental_rotation`
 
-**Cognitive domain:** Spatial visualization, mental imagery
+**Cognitive domain:** <GameDomains slug="mental-rotation" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=mental-rotation" title="Play Mental Rotation" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

@@ -5,17 +5,17 @@ sidebar_label: Delay Discounting
 title: "Delay Discounting"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Delay Discounting
 
 The Delay Discounting task measures temporal impulsivity -- the tendency to prefer smaller immediate rewards over larger delayed ones. Using an adjusting-amount bisection procedure, the task finds each participant's indifference point at multiple delay intervals. Results are quantified with both model-free (Area Under the Curve) and model-based (hyperbolic k) indices of discounting.
 
 **ActivitySpec:** `lamp.delay_discounting`
 
-**Cognitive domain:** Temporal impulsivity, reward valuation, decision-making
+**Cognitive domain:** <GameDomains slug="delay-discounting" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=delay-discounting" title="Play Delay Discounting" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

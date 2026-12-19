@@ -5,6 +5,8 @@ sidebar_label: Symbol-Digit Substitution
 title: "Symbol-Digit Substitution"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Symbol-Digit Substitution
 
 
@@ -12,11 +14,9 @@ Originally part of the Wechsler Adult Intelligence Scale, the Symbol-Digit Subst
 
 **ActivitySpec:** `lamp.symbol_digit_substitution`
 
-**Cognitive domain:** Motor speed, attention, associative thinking
+**Cognitive domain:** <GameDomains slug="symbol-digit-substitution" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=symbol-digit-substitution" title="Play Symbol-Digit Substitution" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -50,6 +50,10 @@ Scoring is based on the total number of correct symbols selected within the give
 3. Jaeger, J. (2018) Digit symbol substitution test: the case for sensitivity over specificity. Journal of Clinical Psychopharmacology, 38(5), 513. DOI: [10.1097/JCP.0000000000000941](https://doi.org/10.1097/JCP.0000000000000941)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="symbol-digit-substitution" />
 
 ## Data
 

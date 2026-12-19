@@ -5,6 +5,8 @@ sidebar_label: Jewels A
 title: "Jewels A"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Jewels A
 
 
@@ -12,11 +14,9 @@ Jewels A is based on the Trail Making Test, a standard screening tool for dement
 
 **ActivitySpec:** `lamp.jewels_a`
 
-**Cognitive domain:** Executive function, visual and motor abilities
+**Cognitive domain:** <GameDomains slug="jewels-a" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=jewels-a" title="Play Jewels A" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -74,6 +74,10 @@ Scoring is out of 100 points, with each incorrect jewel resulting in a deduction
 4. Robert P. Fellows, Jessamyn Dahmen, Diane Cook & Maureen Schmitter-Edgecombe (2017) Multicomponent analysis of a digital Trail Making Test, The Clinical Neuropsychologist, 31:1, 154-167, DOI: [10.1080/13854046.2016.1238510](https://doi.org/10.1080/13854046.2016.1238510)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="jewels-a" />
 
 ## Data
 

@@ -5,23 +5,23 @@ sidebar_label: Digit Span
 title: "Digit Span"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Digit Span
 
 Digit Span is a standard neuropsychological assessment (Wechsler, 2008) measuring working memory, now scored using the WAIS-IV standard. A sequence of numbers (0–10) is read aloud by an automated voice and shown on screen one at a time. The participant repeats the sequence by tapping the numbers, either in forwards or backwards order. The game is adaptive — the sequence length changes based on whether the participant answered correctly. Use `forward_span`, `backward_span`, and `total_raw_score` for cognitive analysis; the `score` field is retained for legacy compatibility.
 
 **ActivitySpec:** `lamp.digit_span`
 
-**Cognitive domain:** Working memory
+**Cognitive domain:** <GameDomains slug="digit-span" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=digit-span" title="Play Digit Span" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
 ## Configuration
 
-The game is configured through the Activities tab. Select **Digit Span** and choose the forward or backward variant.
+Add the game from the Activities tab by selecting **Digit Span**. There are no settings to configure: each session runs a forward phase followed by a backward phase.
 
 ### Sample Instructions
 
@@ -29,7 +29,7 @@ The game is configured through the Activities tab. Select **Digit Span** and cho
 
 ## Usage
 
-Numbers appear on screen one at a time while being read aloud. After the sequence completes, the participant taps the numbers in the correct order. Forward phase starts at 3-digit sequences, backward phase at 2-digit sequences. Two consecutive errors at the same length end a phase. Each round has a 30-second timeout. Maximum sequence length is 9 digits.
+Numbers appear on screen one at a time while being read aloud. After the sequence completes, the participant taps the numbers in the correct order. The forward phase starts with 3-digit sequences and the backward phase with 2-digit sequences. Each correct answer makes the next sequence one digit longer. A phase ends after two errors, or after a correct 9-digit sequence. Each round has a 30-second timeout.
 
 <details>
 <summary>References</summary>
@@ -37,6 +37,10 @@ Numbers appear on screen one at a time while being read aloud. After the sequenc
 1. Wechsler, D. (2008). Wechsler Adult Intelligence Scale—Fourth Edition: Administration and scoring manual. Pearson.
 
 </details>
+
+## Published studies
+
+<GameStudies slug="digit-span" />
 
 ## Data
 

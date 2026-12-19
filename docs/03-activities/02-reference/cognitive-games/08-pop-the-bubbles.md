@@ -5,6 +5,8 @@ sidebar_label: Pop the Bubbles
 title: "Pop the Bubbles"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Pop the Bubbles
 
 
@@ -12,11 +14,9 @@ A go/no-go attention task where the participant must "pop" target bubbles while 
 
 **ActivitySpec:** `lamp.pop_the_bubbles`
 
-**Cognitive domain:** Attention, inhibition
+**Cognitive domain:** <GameDomains slug="pop-the-bubbles" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=pop-the-bubbles" title="Play Pop the Bubbles" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -55,6 +55,10 @@ Bubbles appear one at a time. The participant must tap target bubbles (go) and a
 ### Scoring
 
 Scoring is based on: percentage of bubbles successfully popped, percentage incorrectly missed, percentage correctly ignored, and percentage incorrectly popped.
+
+## Published studies
+
+<GameStudies slug="pop-the-bubbles" />
 
 ## Data
 

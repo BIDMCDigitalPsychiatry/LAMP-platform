@@ -5,17 +5,17 @@ sidebar_label: Simple & Choice RT
 title: "Simple & Choice Reaction Time"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Simple & Choice Reaction Time
 
 The Simple and Choice Reaction Time task combines the two most fundamental paradigms in experimental psychology. Simple RT (Donders, 1868) isolates psychomotor processing speed, while Choice RT adds stimulus-response mapping. The difference between the two provides a pure estimate of decision time.
 
 **ActivitySpec:** `lamp.simple_rt`
 
-**Cognitive domain:** Processing speed, psychomotor speed, decision time
+**Cognitive domain:** <GameDomains slug="simple-rt" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=simple-rt" title="Play Simple & Choice Reaction Time" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

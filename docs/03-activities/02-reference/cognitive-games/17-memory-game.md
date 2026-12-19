@@ -5,6 +5,8 @@ sidebar_label: Memory Game
 title: "Memory Game"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Memory Game
 
 
@@ -12,11 +14,9 @@ A visual association memory task (TicTacToe-style) measuring visual, spatial, an
 
 **ActivitySpec:** `lamp.memory_game`
 
-**Cognitive domain:** Visual, spatial, and temporal memory
+**Cognitive domain:** <GameDomains slug="memory-game" />
 
 ## Try it
-
-The task below is the same Memory Game task participants complete in the mindLAMP app, running in the browser. It is configured with 3 images, 3 learning trials, and a 1-minute delay before recall. Nothing is saved.
 
 <iframe src="/play/play?game=memory-game" title="Try Memory Game" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -46,6 +46,10 @@ The task with 3 learning phases can be completed in about 90 seconds (excluding 
 1. Lindeboom, J. et al. (2002) Visual association test to detect early dementia of the Alzheimer type. Journal of Neurology, Neurosurgery & Psychiatry, 73(2), 126-133.
 
 </details>
+
+## Published studies
+
+<GameStudies slug="memory-game" />
 
 ## Data
 

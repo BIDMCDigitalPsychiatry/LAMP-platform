@@ -5,6 +5,8 @@ sidebar_label: Emotion Recognition
 title: "Emotion Recognition"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Emotion Recognition
 
 
@@ -12,7 +14,7 @@ Emotion Recognition tests whether participants can identify the emotion expresse
 
 **ActivitySpec:** `lamp.emotion_recognition`
 
-**Cognitive domain:** Social cognition
+**Cognitive domain:** <GameDomains slug="emotion-recognition" />
 
 ## Configuration
 
@@ -41,6 +43,10 @@ Scoring is based on whether the user correctly identifies the emotion expressed 
   <img src="/img/cognitive-games/emotion-recognition-gameplay.png" alt="Emotion Recognition gameplay" width="280" />
 </div>
 
+
+## Published studies
+
+<GameStudies slug="emotion-recognition" />
 
 ## Data
 

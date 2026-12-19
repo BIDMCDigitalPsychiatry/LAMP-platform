@@ -5,6 +5,8 @@ sidebar_label: Balloon Risk
 title: "Balloon Risk"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Balloon Risk
 
 
@@ -12,11 +14,9 @@ The Balloon Analog Risk Task (BART) is a computerized risk-reward assessment. Th
 
 **ActivitySpec:** `lamp.balloon_risk`
 
-**Cognitive domain:** Risk-taking behavior, decision-making
+**Cognitive domain:** <GameDomains slug="balloon-risk" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=balloon-risk" title="Play Balloon Risk" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -62,6 +62,10 @@ If the balloon does not pop and the user collects, points equal the number of pu
 3. Lauriola, M. et al. (2014) Individual differences in risky decision making: A meta-analysis of sensation seeking and impulsivity with the BART. Journal of Behavioral Decision Making, 27(1), 20-36. DOI: [10.1002/bdm.1784](https://doi.org/10.1002/bdm.1784)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="balloon-risk" />
 
 ## Data
 

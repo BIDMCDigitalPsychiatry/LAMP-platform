@@ -5,6 +5,8 @@ sidebar_label: Spin the Wheel
 title: "Spin the Wheel"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Spin the Wheel
 
 
@@ -12,11 +14,9 @@ Based on the Iowa Gambling Task, Spin the Wheel measures decision-making and ris
 
 **ActivitySpec:** `lamp.spin_wheel`
 
-**Cognitive domain:** Risk-taking behavior, decision-making
+**Cognitive domain:** <GameDomains slug="spin-the-wheel" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=spin-the-wheel" title="Play Spin the Wheel" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -52,6 +52,10 @@ Scoring is based on the amount of money the user has at the end of the game.
 3. Bowman, C. H. et al. (2005) Artificial time constraints on the Iowa gambling task. Brain and Cognition, 57, 21-25. DOI: [10.1016/j.bandc.2004.08.015](https://doi.org/10.1016/j.bandc.2004.08.015)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="spin-the-wheel" />
 
 ## Data
 

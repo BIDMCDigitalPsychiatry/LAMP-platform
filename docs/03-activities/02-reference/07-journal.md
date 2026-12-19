@@ -15,8 +15,6 @@ A freeform journaling activity where participants can record thoughts, write lis
 
 ## Try it
 
-The activity below is the same Journal activity participants use in the mindLAMP app, running in the browser. The entry is not saved.
-
 <iframe src="/play/play?game=journal" title="Try Journal" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
 ## Configuration

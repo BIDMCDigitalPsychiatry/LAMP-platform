@@ -5,6 +5,8 @@ sidebar_label: Maze Game
 title: "Maze Game"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Maze Game
 
 
@@ -12,11 +14,9 @@ The Maze task measures motor control and spatial problem-solving. Digital maze g
 
 **ActivitySpec:** `lamp.maze_game`
 
-**Cognitive domain:** Visual cognition, spatial problem-solving
+**Cognitive domain:** <GameDomains slug="maze-game" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=maze-game" title="Play Maze Game" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -44,6 +44,10 @@ Scoring is based on the time taken to complete each level and the number of leve
 3. Wilkins, L. K. et al. (2017) Hippocampal activation and memory performance in schizophrenia depend on strategy use in a virtual maze. Psychiatry Research: Neuroimaging, 268, 1-8. DOI: [10.1016/j.pscychresns.2017.07.007](https://doi.org/10.1016/j.pscychresns.2017.07.007)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="maze-game" />
 
 ## Data
 

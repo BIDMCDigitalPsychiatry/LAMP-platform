@@ -5,17 +5,17 @@ sidebar_label: Funny Memory
 title: "Funny Memory"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Funny Memory
 
 Also known as the Associative Memory Game, Funny Memory is derived from visual association memory tests. Participants view image pairs with unrelated objects combined in the same image (e.g., a fox in an ice cream cone), then must recall and recognize these associations through multiple phases: learning, delay, free recall, cued recall, and recognition.
 
 **ActivitySpec:** `lamp.funny_memory`
 
-**Cognitive domain:** Associative memory, visual memory
+**Cognitive domain:** <GameDomains slug="funny-memory" />
 
 ## Try it
-
-The task below is the same Funny Memory task participants complete in the mindLAMP app, running in the browser. It is configured with 2 learning trials, 5 seconds per image, and a 1-minute delay. The task records spoken answers, so it asks for microphone access after **Start** is pressed. Nothing is saved.
 
 <iframe src="/play/play?game=funny-memory" title="Try Funny Memory" loading="lazy" allow="microphone" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -39,6 +39,10 @@ The assessment progresses through multiple phases:
 1. Lindeboom, J. et al. (2002) Visual association test to detect early dementia of the Alzheimer type. Journal of Neurology, Neurosurgery, and Psychiatry, 73(2), 126-133. DOI: [10.1136/jnnp.73.2.126](https://doi.org/10.1136/jnnp.73.2.126)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="funny-memory" />
 
 ## Data
 

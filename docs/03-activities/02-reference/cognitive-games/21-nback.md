@@ -5,17 +5,17 @@ sidebar_label: N-Back
 title: "N-Back"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # N-Back
 
 The N-Back task is a continuous performance measure of working memory updating (Owen et al., 2005). Participants view a sequence of letters and must identify when the current letter matches the one shown N items ago. Performance is quantified using signal detection theory (d-prime and criterion), providing precise measures of working memory capacity that separate sensitivity from response bias.
 
 **ActivitySpec:** `lamp.nback`
 
-**Cognitive domain:** Working memory, working memory updating
+**Cognitive domain:** <GameDomains slug="nback" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=nback" title="Play N-Back" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

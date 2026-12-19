@@ -5,17 +5,17 @@ sidebar_label: Sliding Puzzle
 title: "Sliding Puzzle"
 ---
 
+import {GameDomains} from '@site/src/components/CognitiveGames';
+
 # Sliding Puzzle
 
 The Sliding Puzzle is a classic spatial problem-solving task that measures planning depth, spatial working memory, and problem-solving strategy. Participants slide numbered tiles to arrange them in order. The implementation computes the mathematically optimal solution (via IDA* with Manhattan distance heuristic) so move efficiency can be precisely measured.
 
 **ActivitySpec:** `lamp.sliding_puzzle`
 
-**Cognitive domain:** Spatial planning, spatial working memory, problem-solving
+**Cognitive domain:** <GameDomains slug="sliding-puzzle" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=sliding-puzzle" title="Play Sliding Puzzle" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 

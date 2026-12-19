@@ -5,6 +5,8 @@ sidebar_label: Spatial Span
 title: "Spatial Span"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Spatial Span
 
 
@@ -12,11 +14,9 @@ Spatial Span assesses visuospatial memory, derived from the Corsi Block Test and
 
 **ActivitySpec:** `lamp.spatial_span`
 
-**Cognitive domain:** Visuospatial memory, working memory
+**Cognitive domain:** <GameDomains slug="spatial-span" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=spatial-span" title="Play Spatial Span" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -75,6 +75,10 @@ Scoring is based on how many times participants can correctly complete the task 
 4. Douglas, K. M. et al. (2018) Prevalence of cognitive impairment in major depression and bipolar disorder. Bipolar Disorders, 20(3), 260-274. DOI: [10.1111/bdi.12602](https://doi.org/10.1111/bdi.12602)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="spatial-span" />
 
 ## Data
 

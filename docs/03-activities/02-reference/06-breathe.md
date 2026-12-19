@@ -13,8 +13,6 @@ A guided breathing and meditation exercise with a visual breathing animation, ap
 
 ## Try it
 
-The exercise below is the same Breathe activity participants use in the mindLAMP app, running in the browser with no audio configured. Nothing is saved.
-
 <iframe src="/play/play?game=breathe" title="Try Breathe" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
 ## Configuration

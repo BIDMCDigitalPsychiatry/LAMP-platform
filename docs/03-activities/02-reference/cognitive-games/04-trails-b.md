@@ -5,6 +5,8 @@ sidebar_label: Trails B
 title: "Trails B"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Trails B
 
 
@@ -12,11 +14,9 @@ Trails B is a digital adaptation of Part B of the Trail Making Test. The partici
 
 **ActivitySpec:** `lamp.trails_b`
 
-**Cognitive domain:** Frontoexecutive function
+**Cognitive domain:** <GameDomains slug="trails-b" />
 
 ## Try it
-
-Play the activity right here. This is the same task mindLAMP delivers to participants, running in your browser with default settings; nothing is saved.
 
 <iframe src="/play/play?game=trails-b" title="Play Trails B" loading="lazy" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
@@ -42,7 +42,7 @@ Play the activity right here. This is the same task mindLAMP delivers to partici
 
 ## Usage
 
-The participant sees an array of dots containing numbers and letters and must tap them in the correct alternating sequence. The game has 3 levels (numbers only, letters only, alternating numbers-letters). A 5-mistake limit triggers game over.
+The participant sees an array of dots containing numbers and letters and must tap them in ascending order, alternating between numbers and letters (1, A, 2, B, and so on). The game has three levels, and all three alternate numbers and letters. The first level uses the Level 1 dot count, and the second and third use the Level 2 dot count. Five mistakes end the game.
 
 ### Scoring
 
@@ -54,6 +54,10 @@ Scoring is based on the accuracy with which the user taps out each sequence.
 1. Army Individual Test Battery (1984)
 
 </details>
+
+## Published studies
+
+<GameStudies slug="trails-b" />
 
 ## Data
 

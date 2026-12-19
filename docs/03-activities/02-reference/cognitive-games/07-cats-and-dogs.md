@@ -5,14 +5,16 @@ sidebar_label: Cats and Dogs
 title: "Cats and Dogs"
 ---
 
+import {GameDomains, GameStudies} from '@site/src/components/CognitiveGames';
+
 # Cats and Dogs
 
 
-Originally developed for assessing early-stage Parkinson's disease, Cats and Dogs requires participants to remember where different stimuli are hidden, reproduce their locations, and switch between which stimuli to respond to. The game assesses visual and working memory, attention, response control, and set-shifting.
+Cats and Dogs is a simple memory task. Boxes on the screen briefly lift to show a dog, a cat, or nothing, and the participant then taps the boxes that hid the animal named in the instruction. The instruction changes between levels. In a study of people with schizophrenia, Castillo et al. (2025) grouped the game under working memory and attention.
 
 **ActivitySpec:** `lamp.cats_and_dogs`
 
-**Cognitive domain:** Visual and working memory, attention, response control, set-shifting
+**Cognitive domain:** <GameDomains slug="cats-and-dogs" />
 
 ## Configuration
 
@@ -24,7 +26,7 @@ The game automatically progresses as levels are completed. No researcher-defined
 
 ## Usage
 
-Boxes on the screen temporarily disappear, revealing dogs or cats behind some of them. After the boxes reappear, the participant must select the boxes with the correct animal. As the game progresses, the instructions change — the participant must switch between selecting cats or dogs, functioning as go/no-go stimuli. Later trials require remembering more cues.
+Boxes on the screen temporarily disappear, revealing dogs or cats behind some of them. After the boxes reappear, the participant must select the boxes with the correct animal. As the game progresses, the instructions change — the participant must switch between selecting cats or dogs. Later trials require remembering more cues.
 
 ### Scoring
 
@@ -33,7 +35,7 @@ Scoring is based on the number of correct selections within the timeframe of the
 <details>
 <summary>References</summary>
 
-1. Weil, R. S. et al. (2017) The cats-and-dogs test: a tool to identify visuoperceptual deficits in Parkinson's disease. Movement Disorders, 32(12), 1789-1790. DOI: [10.1002/mds.27176](https://doi.org/10.1002/mds.27176)
+1. Castillo, J. et al. (2025) Mobile cognitive remote assessment of schizophrenia: a global multi-site pilot study. Schizophrenia, 11, 144. DOI: [10.1038/s41537-025-00660-8](https://doi.org/10.1038/s41537-025-00660-8)
 
 </details>
 
@@ -44,6 +46,10 @@ Scoring is based on the number of correct selections within the timeframe of the
 ### Screenshots
 
 <img src="/img/cognitive-games/cats-and-dogs-gameplay.png" alt="Cats and Dogs gameplay" width="280" />
+
+## Published studies
+
+<GameStudies slug="cats-and-dogs" />
 
 ## Data
 
