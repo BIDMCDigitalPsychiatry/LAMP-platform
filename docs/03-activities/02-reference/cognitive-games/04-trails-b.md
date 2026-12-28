@@ -51,7 +51,7 @@ Scoring is based on the accuracy with which the user taps out each sequence.
 <details>
 <summary>References</summary>
 
-1. Army Individual Test Battery (1984)
+1. Army Individual Test Battery (1944)
 
 </details>
 

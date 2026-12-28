@@ -21,7 +21,6 @@ mindLAMP collects sensor data continuously in the background on mobile devices:
 - **Do not enable Low Power Mode / Battery Saver** — This is the most common resolvable cause of poor passive data quality (Calvert et al., 2026). Low Power Mode restricts background processes including GPS and accelerometer collection. Keep the device charged regularly to avoid the device entering Low Power Mode automatically. See [Download & Setup](download) for device-specific battery settings.
 - **Offline collection** — The app continues collecting data even when the device is offline. Sensor readings are cached locally and uploaded when connectivity is restored.
 - **Battery impact** — Background data collection does consume battery. The impact depends on which sensors are enabled and their sampling rates.
-- **Low-power proxy mode** — mindLAMP supports a [low-power proxy mode](/developer/architecture/low-power) that reduces battery and bandwidth consumption by batching data transmissions at longer intervals (configured at the server level).
 - **Checking data collection status** — From the dashboard, coordinators can monitor whether a participant's device is actively collecting data by checking the data quality indicators on the Users tab. See [The Dashboard](/dashboard) for details.
 
 If passive data is not appearing as expected, see [Data Quality](/sensors-data/usage) for troubleshooting steps.

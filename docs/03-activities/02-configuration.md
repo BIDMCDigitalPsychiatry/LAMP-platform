@@ -15,7 +15,7 @@ All activity types share a set of configuration options, managed through the [Ac
 
 ![Activities tab in the dashboard](../04-dashboard/assets/activities_tab_overview.png)
 
-Click on any activity to open its settings:
+Click the pencil icon on an activity card to open its settings:
 
 ![Activity common settings form showing group, title, icon, tab placement, description, feed visibility, and streak popup](../04-dashboard/assets/activities_common_settings.png)
 
@@ -23,7 +23,7 @@ Click on any activity to open its settings:
 - **Tab placement** — Which app tab the activity appears in (Assess, Learn, Manage, or Portal). Can be customized per activity.
 - **Description** — Optional text shown to participants before they begin.
 - **Feed visibility** — Whether the activity appears in the Feed tab when scheduled.
-- **Icon** — Custom icon (PNG, SVG, or JPEG, under 1 MB).
+- **Icon** — Custom icon (any image file, up to 2 MB).
 - **Streak popup** — When enabled, shows a popup when a participant completes activities on consecutive days, encouraging continued engagement.
 
 ## Activity Groups
@@ -42,7 +42,7 @@ Activities can be exported as JSON files and imported into other studies or site
 
 ![Selected activities with Export action](../04-dashboard/assets/activities_selected_actions.png)
 
-4. A JSON file will be downloaded containing the full activity configuration.
+4. A file named `export.json` is downloaded. It holds the full configuration of the selected activities in an encoded form, so it cannot be read or edited as text. Import the file as it is.
 
 ### Importing
 
@@ -60,7 +60,7 @@ Activities can be exported as JSON files and imported into other studies or site
 To create a modified version of an existing activity:
 
 1. Navigate to the Activities tab.
-2. Click on the activity you wish to modify.
+2. Click the pencil icon on the activity you wish to modify.
 3. Change the title.
 4. Make your desired changes.
 5. Click **Duplicate** (not Save).

@@ -25,7 +25,7 @@ Raw features query the LAMP API and normalize low-level data streams into a cons
 | `device_state` | [`lamp.device_state`](/sensors-data/reference/device-state) | [`screen_active`](../primary-features#screen-active), [`battery_level`](../secondary-features#device-usage) | Screen on/off, battery level |
 | `steps` | [`lamp.steps`](/sensors-data/reference/steps) | [`step_count`](../secondary-features#activity) | Step count and type |
 | `nearby_device` | [`lamp.nearby_device`](/sensors-data/reference/nearby-devices) | [`nearby_device_count`](../secondary-features#activity) | Bluetooth/WiFi detections |
-| `telephony` | [`lamp.telephony`](/sensors-data/reference/telephony) | [`call_number`](../secondary-features#communication), [`call_duration`](../secondary-features#communication), [`call_degree`](../secondary-features#communication) | Call metadata |
+| `telephony` | [`lamp.telephony`](/sensors-data/reference/telephony) | [`call_number`](../secondary-features#communication), [`call_duration`](../secondary-features#communication) | Call metadata |
 | `analytics` | [`lamp.analytics`](/sensors-data/reference/analytics) | [`step_count`](../secondary-features#activity) (version detection), [`app_time`](../secondary-features#device-usage) | App usage events |
 | `sleep` | [`lamp.sleep`](/sensors-data/reference/sleep) | [`healthkit_sleep_duration`](../secondary-features#health) | Sleep stage data |
 | `screen_state` | `lamp.screen_state` (deprecated) | [`inactive_duration`](../secondary-features#device-usage) | Legacy screen state events |
@@ -68,7 +68,7 @@ The following raw features correspond to deprecated sensors. They remain in Cort
 |-------------|-------------------|-------------|
 | `bluetooth` | `lamp.bluetooth` | `nearby_device` |
 | `calls` | `lamp.calls` | `telephony` |
-| `sms` | `lamp.sms` | `telephony` |
+| `sms` | `lamp.sms` | `messages_usage` (SensorKit) |
 | `gyroscope` | `lamp.gyroscope` | `device_motion` |
 
 ## Usage

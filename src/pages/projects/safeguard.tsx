@@ -206,7 +206,6 @@ const features: Feature[] = [
     ],
     useCases:
       'Messaging can support light-touch coaching, reminders to complete app activities, or follow-up when a participant appears disengaged. It can also be used for logistical communication, such as helping users navigate the app, resolve access issues, or understand where to find specific resources.',
-    extends: { label: 'Messaging (standard mindLAMP)', href: '/dashboard/messaging' },
   },
   {
     id: 'video-conferencing',

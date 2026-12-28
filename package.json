@@ -285,7 +285,7 @@
           { "from": "/guides/sensors-wearables/battery_data_usage", "to": "/app/getting-started/background-collection" },
           { "from": "/guides/managing-studies/import_activities", "to": "/activities/configuration" },
           { "from": "/guides/managing-studies/view_dashboard", "to": "/dashboard" },
-          { "from": "/guides/managing-studies/care_team", "to": "/dashboard/messaging" },
+          { "from": "/guides/managing-studies/care_team", "to": "/dashboard" },
           { "from": "/guides/managing-studies/instruments", "to": "/activities/reference/surveys" },
           { "from": "/guides/app-tabs/app", "to": "/app" },
           { "from": "/guides/app-tabs/learn", "to": "/app/app-tabs/learn-assess-manage" },

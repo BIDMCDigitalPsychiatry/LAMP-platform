@@ -12,7 +12,7 @@ This section covers self-hosting the LAMP Platform. Most organizations use the h
 
 The LAMP Platform consists of:
 
-- **Backend**: API server (Node.js), database (CouchDB/MongoDB-compatible), Redis cache, NATS message queue
+- **Backend**: API server (Node.js), database (MongoDB-compatible), Redis cache, NATS message queue
 - **Frontend**: Web dashboard, iOS app, Android app
 - **Service Worker**: Optional automation and intervention scheduling
 

@@ -56,7 +56,7 @@ Verify the database is running:
 curl http://localhost:5984/
 ```
 
-Check that the MongoDB/CouchDB connection string in the LAMP server configuration matches your database deployment.
+Check that the MongoDB connection string in the LAMP server configuration matches your database deployment.
 
 ### API Server Not Responding
 

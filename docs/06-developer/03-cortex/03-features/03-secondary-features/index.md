@@ -59,7 +59,7 @@ Periods with no raw data return `None` for the value.
 |---------|-----------|--------|-------------|
 | `call_number` | `telephony` or `phone_usage` (SensorKit) | count | Total number of calls. |
 | `call_duration` | `telephony` or `phone_usage` (SensorKit) | duration (ms) | Total call duration. |
-| `call_degree` | `telephony` or `phone_usage` (SensorKit) | count | Number of unique contacts called. |
+| `call_degree` | `phone_usage` (SensorKit) | count | Number of unique contacts called. |
 | `text_number` | `messages_usage` (SensorKit) | count | Total number of text messages. |
 | `text_degree` | `messages_usage` (SensorKit) | count | Number of unique contacts texted. |
 
@@ -76,7 +76,7 @@ Periods with no raw data return `None` for the value.
 |-----------|------|---------|-------------|
 | `text_direction` | string | `"all"` | Filter: `"all"`, `"incoming"`, or `"outgoing"` (text_number only) |
 
-**Sensor requirements:** `call_number`, `call_duration`, and `call_degree` work with standard [`lamp.telephony`](/sensors-data/reference/telephony) data. `text_number` and `text_degree` require iOS SensorKit (`messages_usage`).
+**Sensor requirements:** `call_number` and `call_duration` work with standard [`lamp.telephony`](/sensors-data/reference/telephony) data. `call_degree` requires iOS SensorKit (`phone_usage`) and the setting `sensor="SensorKit"`. `text_number` and `text_degree` require iOS SensorKit (`messages_usage`).
 
 ---
 
@@ -200,7 +200,7 @@ Features that are typically used together for specific analyses:
 
 - **Mobility profile:** `hometime` + `entropy` + `trip_distance` + `trip_duration` — characterizes overall movement patterns and home/away behavior.
 - **Device engagement:** `screen_duration` + `inactive_duration` + `step_count` — combines screen usage with physical activity indicators.
-- **Communication:** `call_number` + `call_degree` + `text_number` + `text_degree` — measures social interaction volume and network diversity.
+- **Communication:** `call_number` + `call_duration` — measures call volume. Where iOS SensorKit is available, add `call_degree` + `text_number` + `text_degree` for texting and network diversity.
 
 ## Deprecated Features
 

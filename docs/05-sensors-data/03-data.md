@@ -61,7 +61,7 @@ The following sensor identifiers have been superseded. Data collected under thes
 | `lamp.magnetometer` | [`lamp.device_motion`](/sensors-data/reference/device-motion) | Magnetic field data now in `magnetic` sub-object |
 | `lamp.screen_state` | [`lamp.device_state`](/sensors-data/reference/device-state) | Identical schema — renamed for clarity |
 | `lamp.calls` | [`lamp.telephony`](/sensors-data/reference/telephony) | Call type changed from integer codes to string labels |
-| `lamp.sms` | [`lamp.telephony`](/sensors-data/reference/telephony) | Text metadata now combined with call data |
+| `lamp.sms` | — | Removed. Text counts are available from iOS SensorKit (`messages_usage`). |
 | `lamp.bluetooth` | [`lamp.nearby_device`](/sensors-data/reference/nearby-devices) | Field names changed; now includes WiFi alongside Bluetooth |
 | `lamp.wifi` | [`lamp.nearby_device`](/sensors-data/reference/nearby-devices) | BSSID/SSID fields changed to `address`/`name` |
 | `lamp.distance` | — | Removed. Distance available via `lamp.steps` with `type: "distance"` |

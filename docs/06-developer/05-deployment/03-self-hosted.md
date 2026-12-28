@@ -57,15 +57,17 @@ LAMP.connect('admin@server.com', 'password', 'your-domain.com')
 
 ## Password Policies
 
-System administrators can enforce password complexity rules using the `lamp.dashboard.security_preferences` tag:
+Passwords set in the dashboard must have at least 8 characters, with an uppercase letter, a lowercase letter, a number, and a symbol.
+
+System administrators can add a further rule with the `lamp.dashboard.security_preferences` tag:
 
 ```json
 {
-  "passwordRegex": "^.*(?=.{8,})(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).*$"
+  "password_rule": "^.{12,}$"
 }
 ```
 
-This enforces minimum 8 characters with lowercase, uppercase, and digits. If no tag is set, any password is accepted.
+This example requires at least 12 characters.
 
 ## Mobile App Configuration
 

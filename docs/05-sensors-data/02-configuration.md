@@ -64,17 +64,22 @@ mindLAMP supports data collection from several wearable platforms through health
 
 **Apple Watch**
 - Requirements: watchOS 7+
-- Pairing: Pair with iPhone via the Watch app, then download mindLAMP from the App Store on the Watch and sign in.
+- Pairing: Pair with iPhone via the Watch app.
 - Data: Heart rate, HRV, sleep, workouts, respiratory rate, blood oxygen, and more (via HealthKit).
 
 **WearOS**
 - Requirements: WearOS 3+ (Android 11+)
 - Compatible brands: Samsung Galaxy Watch 4+, Fossil, TicWatch, Motorola, Huawei.
-- Pairing: Pair with Android phone via the Wear app, then download mindLAMP from the Play Store on the watch and sign in.
+- Pairing: Pair with Android phone via the Wear app.
 - Data: Heart rate, sleep, workouts, and other Health Connect-compatible data.
 
 **Fitbit**
 - Integration: Indirect, through Google Health Connect. Fitbit data synced to Health Connect is accessible to mindLAMP on Android.
+- On iPhone: Fitbit data can reach mindLAMP through Apple Health. In addition to the normal setup, the participant:
+  1. Downloads the Google Health app and allows its Bluetooth prompt, which lets the Fitbit sync to it.
+  2. Signs in with a Google or Fitbit account.
+  3. Syncs the Fitbit device.
+  4. In the Google Health app, turns on syncing with Apple Health and allows all data types.
 - No separate mindLAMP app on the Fitbit device.
 
 **Oura Ring**
@@ -96,7 +101,6 @@ Any wearable that writes data to HealthKit or Health Connect can potentially pro
 1. Pair the wearable with the participant's phone.
 2. Ensure health data is syncing to HealthKit / Health Connect.
 3. Grant mindLAMP permissions to read health data (see [Download & Setup](/app/getting-started/download)).
-4. For Apple Watch and WearOS: install and sign in to mindLAMP on the watch for direct accelerometer and sensor collection from the wrist.
 
 ## Health Platform Integration
 

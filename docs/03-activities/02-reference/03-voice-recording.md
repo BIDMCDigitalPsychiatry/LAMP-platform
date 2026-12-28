@@ -7,11 +7,13 @@ title: "Voice Recording"
 
 # Voice Recording
 
-![Voice Recording start screen](/img/voice-recording/start-screen.png)
-
 Voice recording activities allow participants to record audio, which can be used for speech-based assessments or qualitative data collection. Recordings are stored as MP3 files.
 
 **ActivitySpec:** `lamp.recording`
+
+## Try it
+
+<iframe src="/play/play?game=voice-recording" title="Try Voice Recording" loading="lazy" allow="microphone" style={{width: '100%', maxWidth: '420px', height: '740px', border: 'none'}}></iframe>
 
 ## Configuration
 
@@ -30,7 +32,7 @@ This is useful for providing specific instructions on what to record or includin
 
 ## Usage
 
-The participant sees a prompt and records up to 2 minutes of audio. They can pause and resume the recording. If unsatisfied, they can press "Clear" and re-record. When satisfied, they press "Upload" to submit.
+The participant sees a prompt and records up to 2 minutes of audio. They can pause and resume the recording. If unsatisfied, they can press "Clear" and re-record. When satisfied, they press "Upload" to submit. The three states are shown below.
 
 | | | |
 |---|---|---|

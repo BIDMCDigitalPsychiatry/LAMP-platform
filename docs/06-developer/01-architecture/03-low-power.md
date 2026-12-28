@@ -1,5 +1,6 @@
 ---
 title: "Low-Power Mode"
+draft: true
 description: "Proxy mode that reduces battery and bandwidth consumption by batching data transmissions."
 ---
 

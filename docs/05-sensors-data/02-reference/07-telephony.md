@@ -6,7 +6,7 @@ title: "Telephony"
 
 # Telephony (`lamp.telephony`)
 
-Records call metadata (not content). Call traces are hashed identifiers — the same contact produces a consistent trace, enabling degree analysis without exposing the actual phone number.
+Records call metadata (not content): whether each call was incoming, outgoing, or missed, and how long it lasted. No phone number or contact name is recorded.
 
 ## Configuration
 
@@ -24,9 +24,8 @@ Call events are recorded automatically. No participant action is required. Only 
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `type` | string | `"incoming"`, `"outgoing"`, or `"missed"` |
-| `duration` | number | Call duration in seconds |
-| `trace` | string | Hashed contact identifier |
+| `type` | string | `"incoming"`, `"outgoing"`, or `"missed"`. iOS records only calls that connected, so `"missed"` comes from Android only. |
+| `duration` | number | Call duration. Units depend on the app: Android sends milliseconds. The iOS app up to version 2023.5.2 sends whole seconds; newer iOS builds send milliseconds. Check the app version in [`lamp.analytics`](/sensors-data/reference/analytics) before combining data across platforms. |
 
 ### Example
 
@@ -36,15 +35,14 @@ Call events are recorded automatically. No participant action is required. Only 
   "sensor": "lamp.telephony",
   "data": {
     "type": "incoming",
-    "duration": 24,
-    "trace": "22F222FF-F2F2-4000-92F3-293049DC4FEC"
+    "duration": 24000
   }
 }
 ```
 
 ### Cortex Features
 
-[`telephony`](/developer/cortex/features/raw-features) (raw) → [`call_number`](/developer/cortex/features/secondary-features#communication), [`call_duration`](/developer/cortex/features/secondary-features#communication), [`call_degree`](/developer/cortex/features/secondary-features#communication) (secondary)
+[`telephony`](/developer/cortex/features/raw-features) (raw) → [`call_number`](/developer/cortex/features/secondary-features#communication), [`call_duration`](/developer/cortex/features/secondary-features#communication) (secondary)
 
 Call features accept a `call_direction` parameter: `"all"`, `"incoming"`, or `"outgoing"`.
 

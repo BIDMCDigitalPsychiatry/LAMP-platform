@@ -20,7 +20,7 @@ Cortex processes mindLAMP data through three tiers. **Raw features** fetch senso
 
 ## Pipeline Overview
 
-<svg viewBox="0 0 800 920" xmlns="http://www.w3.org/2000/svg" style={{width: '100%', maxWidth: '800px', margin: '2rem auto', display: 'block'}}>
+<svg viewBox="0 0 800 964" xmlns="http://www.w3.org/2000/svg" style={{width: '100%', maxWidth: '800px', margin: '2rem auto', display: 'block'}}>
   <defs>
     <linearGradient id="sourceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stopColor="#334155" />
@@ -145,21 +145,18 @@ Cortex processes mindLAMP data through three tiers. **Raw features** fetch senso
   <line x1="155" y1="314" x2="203" y2="314" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" />
   <line x1="315" y1="314" x2="558" y2="314" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" strokeDasharray="4 3" />
 
-  {/* ===== Telephony (raw centered between 3 secondaries, symmetric split arrows) ===== */}
+  {/* ===== Telephony (raw centered between 2 secondaries, symmetric split arrows) ===== */}
   <rect x="25" y="350" width="130" height="24" rx="5" fill="#f1f5f9" stroke="#cbd5e1" strokeWidth="1" />
   <text x="90" y="366" textAnchor="middle" fill="#334155" fontFamily="system-ui, sans-serif" fontSize="10" fontWeight="600">lamp.telephony</text>
   <rect x="205" y="350" width="110" height="24" rx="5" fill="#eff6ff" stroke="#bfdbfe" strokeWidth="1" />
   <text x="260" y="366" textAnchor="middle" fill="#1e40af" fontFamily="system-ui, sans-serif" fontSize="10">telephony</text>
-  <rect x="560" y="332" width="210" height="20" rx="4" fill="#f5f3ff" stroke="#ddd6fe" strokeWidth="1" />
-  <text x="665" y="346" textAnchor="middle" fill="#5b21b6" fontFamily="system-ui, sans-serif" fontSize="10">call_number</text>
-  <rect x="560" y="354" width="210" height="20" rx="4" fill="#f5f3ff" stroke="#ddd6fe" strokeWidth="1" />
-  <text x="665" y="368" textAnchor="middle" fill="#5b21b6" fontFamily="system-ui, sans-serif" fontSize="10">call_duration</text>
-  <rect x="560" y="376" width="210" height="20" rx="4" fill="#f5f3ff" stroke="#ddd6fe" strokeWidth="1" />
-  <text x="665" y="390" textAnchor="middle" fill="#5b21b6" fontFamily="system-ui, sans-serif" fontSize="10">call_degree</text>
+  <rect x="560" y="340" width="210" height="20" rx="4" fill="#f5f3ff" stroke="#ddd6fe" strokeWidth="1" />
+  <text x="665" y="354" textAnchor="middle" fill="#5b21b6" fontFamily="system-ui, sans-serif" fontSize="10">call_number</text>
+  <rect x="560" y="364" width="210" height="20" rx="4" fill="#f5f3ff" stroke="#ddd6fe" strokeWidth="1" />
+  <text x="665" y="378" textAnchor="middle" fill="#5b21b6" fontFamily="system-ui, sans-serif" fontSize="10">call_duration</text>
   <line x1="155" y1="362" x2="203" y2="362" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" />
-  <line x1="315" y1="356" x2="558" y2="342" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" strokeDasharray="4 3" />
-  <line x1="315" y1="362" x2="558" y2="364" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" strokeDasharray="4 3" />
-  <line x1="315" y1="368" x2="558" y2="386" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" strokeDasharray="4 3" />
+  <line x1="315" y1="358" x2="558" y2="350" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" strokeDasharray="4 3" />
+  <line x1="315" y1="366" x2="558" y2="374" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" strokeDasharray="4 3" />
 
   {/* ===== Sleep ===== */}
   <rect x="25" y="410" width="130" height="24" rx="5" fill="#f1f5f9" stroke="#cbd5e1" strokeWidth="1" />
@@ -254,12 +251,19 @@ Cortex processes mindLAMP data through three tiers. **Raw features** fetch senso
   <text x="665" y="840" textAnchor="middle" fill="#5b21b6" fontFamily="system-ui, sans-serif" fontSize="10">visit_time</text>
   <line x1="315" y1="836" x2="558" y2="836" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" strokeDasharray="4 3" />
 
+  {/* --- phone_usage → call_degree --- */}
+  <rect x="205" y="868" width="110" height="24" rx="5" fill="#eff6ff" stroke="#bfdbfe" strokeWidth="1" />
+  <text x="260" y="884" textAnchor="middle" fill="#1e40af" fontFamily="system-ui, sans-serif" fontSize="10">phone_usage</text>
+  <rect x="560" y="868" width="210" height="24" rx="5" fill="#f5f3ff" stroke="#ddd6fe" strokeWidth="1" />
+  <text x="665" y="884" textAnchor="middle" fill="#5b21b6" fontFamily="system-ui, sans-serif" fontSize="10">call_degree</text>
+  <line x1="315" y1="880" x2="558" y2="880" stroke="#94a3b8" strokeWidth="1.2" markerEnd="url(#arrow)" strokeDasharray="4 3" />
+
   {/* ===== LEGEND ===== */}
-  <rect x="20" y="866" width="755" height="40" rx="8" fill="#f8fafc" stroke="#e2e8f0" strokeWidth="1" />
-  <line x1="40" y1="890" x2="70" y2="890" stroke="#94a3b8" strokeWidth="1.5" markerEnd="url(#arrow)" />
-  <text x="78" y="894" fill="#475569" fontFamily="system-ui, sans-serif" fontSize="10">Full pipeline (raw → primary → secondary)</text>
-  <line x1="420" y1="890" x2="450" y2="890" stroke="#94a3b8" strokeWidth="1.5" strokeDasharray="4 3" markerEnd="url(#arrow)" />
-  <text x="458" y="894" fill="#475569" fontFamily="system-ui, sans-serif" fontSize="10">Direct (raw → secondary, skipping primary)</text>
+  <rect x="20" y="910" width="755" height="40" rx="8" fill="#f8fafc" stroke="#e2e8f0" strokeWidth="1" />
+  <line x1="40" y1="934" x2="70" y2="934" stroke="#94a3b8" strokeWidth="1.5" markerEnd="url(#arrow)" />
+  <text x="78" y="938" fill="#475569" fontFamily="system-ui, sans-serif" fontSize="10">Full pipeline (raw → primary → secondary)</text>
+  <line x1="420" y1="934" x2="450" y2="934" stroke="#94a3b8" strokeWidth="1.5" strokeDasharray="4 3" markerEnd="url(#arrow)" />
+  <text x="458" y="938" fill="#475569" fontFamily="system-ui, sans-serif" fontSize="10">Direct (raw → secondary, skipping primary)</text>
 </svg>
 
 Raw features virtualize low-level data streams into a consistent format, handling iOS/Android harmonization automatically. Primary features produce **sparse** output — a variable number of discrete events per time range (e.g., a list of trips or screen-on bouts, each with start/end timestamps). Secondary features produce **dense** output — exactly one value per time window (e.g., total daily screen time, daily step count), making them directly suitable for statistical analysis and clinical reporting.

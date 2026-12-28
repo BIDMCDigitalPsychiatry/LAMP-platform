@@ -45,7 +45,7 @@ Scoring is based on the total number of correct symbols selected within the give
 <details>
 <summary>References</summary>
 
-1. Wechsler, D. (1955) Wechsler adult intelligence scale. Archives of Clinical Neuropsychology. DOI: [10.1037/t15169-000](https://doi.org/10.1037/t15169-000)
+1. Wechsler, D. (1955). *Manual for the Wechsler Adult Intelligence Scale.* New York: Psychological Corporation.
 2. McLeod, D. R. et al. (1982) An automated version of the digit symbol substitution test (DSST). Behavior Research Methods & Instrumentation, 14(5), 463-466. DOI: [10.3758/BF03203313](https://doi.org/10.3758/BF03203313)
 3. Jaeger, J. (2018) Digit symbol substitution test: the case for sensitivity over specificity. Journal of Clinical Psychopharmacology, 38(5), 513. DOI: [10.1097/JCP.0000000000000941](https://doi.org/10.1097/JCP.0000000000000941)
 

@@ -43,43 +43,11 @@ The server prepares instructions for internal components based on the data uploa
 
 ## Step 5: Database records the incoming data.
 
-Depending on the server’s system configuration and the content of the data uploaded, the database then records all event data and schedules an automated backup. The database considers the origin of the events as it saves them, harmonizing data from various sensors through a unified schema.
+Depending on the server’s system configuration and the content of the data uploaded, the database then records all event data. The database considers the origin of the events as it saves them, harmonizing data from various sensors through a unified schema.
 
 ![](assets/Untitled_75.png)
 
-## Step 6: The scheduler coordinates and runs automations.
-
-Once the database completes saving data and any backup processes, the scheduler component is engaged to determine if any data processing “applets” or other internal maintenance tasks need to run. After assessing cost and priority, the scheduler creates an execution plan consisting of the above and notifies these components. The scheduler relies on heuristics gathered from audit logs to determine the plan.
-
-![](assets/Untitled_76.png)
-
-## Step 7: Applets are launched into a safe environment and run.
-
-Assuming no internal maintenance tasks need to run, the scheduler may create an execution plan with only a single applet. Once started, a new virtual environment is prepared and securely isolated from other data. For example, an R environment would analyze the script to run and install the correct versions of all required packages, replicating the environment used by the applet's author.
-
-[Please contact us directly for guidance on delivery of just-in-time interventions.](mailto:mindlamp@bidmc.harvard.edu)
-
-![](assets/Untitled_77.png)
-
-## Step 8: Applet results are saved after being run.
-
-As the applet executes, its input and output are spliced from the automation controller and saved as tags. For example, an applet called "com.test.some_script" may create a new tag “com.test.some_script” attached to some resource in the database, or append to an existing tag with the same name. Any runtime logs are extracted separately from this result.
-
-![](assets/Untitled_78.png)
-
-## Step 9: Applet results are persisted for later access.
-
-If an applet is configured to persist its output, the data are persisted to the database as a tag and may be accessed by a client app directly at a later time. For example, an applet may compute a dynamic visualization to be cached, or it could lookup login credentials from a predefined tag to access and convert data from a third-party system such as Fitbit into native resource objects which are then persisted by the database.
-
-![](assets/Untitled_79.png)
-
-## Step 10: Scheduler updates invocation and audit log.
-
-Once an execution plan completes, the scheduler records statistics about it for its next engagement.
-
-![](assets/Untitled_80.png)
-
-## Step 11: Request completes with any response data.
+## Step 6: Request completes with any response data.
 
 If any controller responds to their currently executing instruction with a response payload (such as the execution output of an applet), it is bundled and returned to the API client synchronously. If a controller needs more time to process an instruction, it can return a pointer to an operation resource that can be used in a later asynchronous request to the server to locate the response once completed. If a controller chooses to respond to an instruction but is unable to complete it, the response returns immediately to the client app as an error.
 
