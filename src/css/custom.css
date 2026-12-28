@@ -85,7 +85,7 @@
   --ifm-footer-background-color: var(--ifm-background-surface-color);
   --ifm-footer-color: var(--ifm-color-emphasis-700);
   --ifm-footer-link-color: var(--ifm-color-emphasis-700);
-  --ifm-footer-link-hover-color: var(--ifm-color-primary);
+  --ifm-footer-link-hover-color: var(--mindlamp-text-blue);
   --ifm-footer-title-color: var(--ifm-heading-color);
 
   /* ========== Other ========== */
@@ -130,7 +130,7 @@
   --ifm-footer-background-color: var(--ifm-background-surface-color);
   --ifm-footer-color: var(--ifm-color-emphasis-400);
   --ifm-footer-link-color: var(--ifm-color-emphasis-400);
-  --ifm-footer-link-hover-color: var(--ifm-color-primary);
+  --ifm-footer-link-hover-color: var(--mindlamp-text-blue);
 
   /* Functional colors - adjusted for dark mode */
   --btn-outline-border: var(--ifm-color-emphasis-400);
@@ -139,6 +139,37 @@
   --btn-outline-hover-border: var(--ifm-color-emphasis-300);
 
   --docusaurus-highlighted-code-line-bg: rgba(134, 182, 255, 0.2);
+}
+
+/* ========== Readable text blue ==========
+   The brand blue (#86b6ff) is too pale for text on a white page (contrast 2.07:1).
+   Links, active navigation, and other blue text use a darker blue from the same
+   family (#2563eb, 5.17:1). The brand blue stays for fills, tints, and artwork.
+   Dark mode keeps the lighter blue, which already reads well on a dark page. */
+:root {
+  --mindlamp-text-blue: #2563eb;
+  --mindlamp-text-blue-hover: #1d4ed8;
+
+  --ifm-link-color: var(--mindlamp-text-blue);
+  --ifm-link-hover-color: var(--mindlamp-text-blue-hover);
+  --ifm-menu-color-active: var(--mindlamp-text-blue);
+  --ifm-navbar-link-hover-color: var(--mindlamp-text-blue);
+  --ifm-breadcrumb-color-active: var(--mindlamp-text-blue);
+  --ifm-tabs-color-active: var(--mindlamp-text-blue);
+  --ifm-tabs-color-active-border: var(--mindlamp-text-blue);
+  --ifm-footer-link-hover-color: var(--mindlamp-text-blue);
+}
+
+[data-theme='dark'] {
+  --mindlamp-text-blue: #a2c9ff;
+  --mindlamp-text-blue-hover: #c4deff;
+}
+
+.table-of-contents__link:hover,
+.table-of-contents__link:hover code,
+.table-of-contents__link--active,
+.table-of-contents__link--active code {
+  color: var(--mindlamp-text-blue);
 }
 
 /* Hide sidebar items with hidden-sidebar class */
@@ -268,7 +299,7 @@
   top: 1rem;
   right: 1.25rem;
   font-size: 1.1rem;
-  color: var(--ifm-color-primary);
+  color: var(--mindlamp-text-blue);
   opacity: 0;
   transition: opacity 0.2s;
 }
@@ -281,7 +312,7 @@
   font-weight: 600;
   font-size: 1rem;
   margin-bottom: 0.35rem;
-  color: var(--ifm-color-primary);
+  color: var(--mindlamp-text-blue);
 }
 
 .doc-card-grid > a > .doc-card-desc {
