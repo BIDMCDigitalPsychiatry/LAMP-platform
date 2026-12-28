@@ -197,11 +197,6 @@ const engagementFeatures: { title: string; description: string; icon: React.Reac
     icon: icons.bell,
   },
   {
-    title: 'Care Team Messaging',
-    description: 'Participants can message their care team directly from the app and receive responses in the same conversation thread.',
-    icon: icons.chat,
-  },
-  {
     title: 'Streak Tracking',
     description: 'A streak counter shows participants how many consecutive days they\'ve completed activities. Displayed after each completion.',
     icon: icons.streak,
@@ -402,18 +397,17 @@ export default function Experience() {
         </div>
       </section>
 
-      {/* Engagement & Communication Features */}
+      {/* Engagement Features */}
       <section className={styles.section}>
         <div className="container">
           <Heading as="h2" className={styles.sectionTitle}>
-            Engagement & Communication
+            Engagement
           </Heading>
           <p className={styles.sectionSubtitle}>
-            The app also includes features for keeping participants engaged and connected
-            to their care team.
+            The app also includes features for keeping participants engaged.
           </p>
 
-          <div className={styles.engagementGrid}>
+          <div className={`${styles.engagementGrid} ${styles.engagementGridFour}`}>
             {engagementFeatures.map((feat, i) => (
               <div key={i} className={styles.engagementCard}>
                 <div className={styles.engagementIcon}>{feat.icon}</div>
@@ -430,7 +424,7 @@ export default function Experience() {
               Feed & notifications &#8594;
             </Link>
             <Link to="/app/profile-settings" className={styles.guideLink} style={{ marginRight: '2rem' }}>
-              Messaging & account &#8594;
+              Account &#8594;
             </Link>
             <Link to="/activities/reference/activity-groups" className={styles.guideLink}>
               Activity groups &#8594;

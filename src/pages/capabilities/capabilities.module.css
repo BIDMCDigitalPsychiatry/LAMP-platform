@@ -2670,6 +2670,13 @@
   margin-top: 2rem;
 }
 
+.engagementGridFour {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 @media screen and (max-width: 996px) {
   .engagementGrid {
     grid-template-columns: repeat(2, 1fr);

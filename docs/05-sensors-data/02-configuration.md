@@ -76,7 +76,7 @@ mindLAMP supports data collection from several wearable platforms through health
 **Fitbit**
 - Integration: Indirect, through Google Health Connect. Fitbit data synced to Health Connect is accessible to mindLAMP on Android.
 - On iPhone: Fitbit data can reach mindLAMP through Apple Health. In addition to the normal setup, the participant:
-  1. Downloads the Google Health app and allows its Bluetooth prompt, which lets the Fitbit sync to it.
+  1. Downloads the Google Health app and allows its Bluetooth prompt, which lets the Fitbit sync to it. The app's location and notification prompts are not needed for this and can be denied.
   2. Signs in with a Google or Fitbit account.
   3. Syncs the Fitbit device.
   4. In the Google Health app, turns on syncing with Apple Health and allows all data types.
