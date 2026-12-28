@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunklamp_platform=globalThis.webpackChunklamp_platform||[]).push([[8146],{29328:a=>{a.exports=JSON.parse('{"metadata":{"permalink":"/blog","page":1,"postsPerPage":10,"totalPages":2,"totalCount":12,"nextPage":"/blog/page/2","blogDescription":"Updates, tutorials, and news from the mindLAMP team","blogTitle":"mindLAMP Updates"}}')}}]);
