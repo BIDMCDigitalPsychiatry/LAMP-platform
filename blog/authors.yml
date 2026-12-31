@@ -25,3 +25,19 @@ johntorous:
 seanryan:
   name: Sean Ryan
   page: true
+
+henryrenninger:
+  name: Henry Renninger
+  image_url: https://avatars.githubusercontent.com/u/130253755?v=4
+  page: true
+  socials:
+    linkedin: henryrenninger
+    github: henryrenninger
+
+alikargarandehkordi:
+  name: Ali Kargarandehkordi
+  image_url: https://avatars.githubusercontent.com/u/96740009?v=4
+  page: true
+  socials:
+    linkedin: ali-kargarandehkordi-b11b0185
+    github: aliknd
